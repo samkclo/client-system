@@ -1,0 +1,4140 @@
+<!doctype html>
+<html lang="zh-TW" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+  <title>專業客戶管理系統</title>
+  <!-- Tailwind 已編譯為本地精簡 CSS，避免正式環境執行 CDN Play 的即時掃描與產生流程。 -->
+  <style id="compiled-tailwind-css">
+*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.visible{visibility:visible}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.mx-auto{margin-left:auto;margin-right:auto}.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mt-1{margin-top:.25rem}.mt-2{margin-top:.5rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-full{height:100%}.min-h-screen{min-height:100vh}.w-full{width:100%}.max-w-md{max-width:28rem}.flex-shrink{flex-shrink:1}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.resize{resize:both}.items-center{align-items:center}.justify-center{justify-content:center}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.overflow-auto{overflow:auto}.border{border-width:1px}.border-t-2{border-top-width:2px}.border-gray-200{--tw-border-opacity:1;border-color:rgb(229 231 235/var(--tw-border-opacity,1))}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251/var(--tw-bg-opacity,1))}.p-4{padding:1rem}.pb-6{padding-bottom:1.5rem}.pt-3{padding-top:.75rem}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.font-bold{font-weight:700}.font-semibold{font-weight:600}.text-black{--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99/var(--tw-text-opacity,1))}.text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55/var(--tw-text-opacity,1))}.text-gray-900{--tw-text-opacity:1;color:rgb(17 24 39/var(--tw-text-opacity,1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.outline{outline-style:solid}.grayscale{--tw-grayscale:grayscale(100%)}.filter,.grayscale{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}
+  </style>
+  <!-- Firebase SDK 連線預熱，降低首次 DNS/TLS 等待時間。 -->
+  <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+  <link rel="dns-prefetch" href="//www.gstatic.com">
+  <!-- Firebase SDK：保留 app → auth → firestore 順序，並以 defer 避免阻塞首屏 HTML。 -->
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js" defer></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js" defer></script>
+  <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js" defer></script>
+  <style>
+    body {
+      box-sizing: border-box;
+      font-size: 14px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", "Apple LiGothic Medium", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    
+    * {
+      box-sizing: border-box;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", "Apple LiGothic Medium", sans-serif;
+    }
+
+    /* 全系統長文字安全基線：任何元件都不能因內容把版面撐出視窗。 */
+    html, body, main, section, .card, .card-body, .form-group, .modal-content,
+    .customer-item, .policy-item, .reminder-item, .birthday-item {
+      min-width: 0;
+      max-width: 100%;
+    }
+
+    html, body {
+      overflow-x: hidden;
+    }
+
+    input, select, textarea, button {
+      min-width: 0;
+      max-width: 100%;
+    }
+
+    input, select, textarea, button, .card-header, .customer-name, .customer-info,
+    .policy-header, .policy-info, .modal-title, #modal-customer-info {
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+    .card-header, .modal-header, .policy-header, .reminder-item, .birthday-item {
+      min-width: 0;
+    }
+
+    .card-header > *, .modal-header > *, .policy-header > *,
+    .reminder-item > div:first-child, .birthday-item > div:first-child {
+      min-width: 0;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+    button {
+      white-space: normal;
+    }
+    
+    h1, h2, h3, h4, h5, h6, .card-header, .customer-name, .policy-header, .modal-title {
+      font-weight: 700 !important;
+    }
+    
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+      margin-bottom: 12px;
+    }
+    
+    .card-header {
+      font-size: 16px;
+      font-weight: 700;
+      padding: 12px 16px;
+      border-bottom: 2px solid #f3f4f6;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    
+    .card-body {
+      padding: 16px;
+    }
+    
+    .btn-primary {
+      background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+      color: white;
+      font-weight: 600;
+      padding: 10px 16px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.2s;
+      font-size: 14px;
+      width: 100%;
+      display: block;
+    }
+    
+    .btn-primary:active {
+      transform: scale(0.98);
+    }
+    
+    .btn-secondary {
+      background: white;
+      color: #374151;
+      font-weight: 600;
+      padding: 10px 16px;
+      border-radius: 8px;
+      border: 2px solid #e5e7eb;
+      cursor: pointer;
+      transition: all 0.2s;
+      font-size: 14px;
+      width: 100%;
+      display: block;
+    }
+    
+    .btn-secondary:active {
+      transform: scale(0.98);
+      background: #f9fafb;
+    }
+    
+    .btn-danger {
+      background: #dc2626;
+      color: white;
+      font-weight: 600;
+      padding: 10px 16px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.2s;
+      font-size: 14px;
+      width: 100%;
+      display: block;
+    }
+    
+    .btn-danger:active {
+      transform: scale(0.98);
+      background: #b91c1c;
+    }
+
+    .btn-orange {
+      background: #f97316;
+      color: white;
+      font-weight: 600;
+      padding: 10px 16px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.2s;
+      font-size: 14px;
+      width: 100%;
+      display: block;
+    }
+    
+    .btn-orange:active {
+      transform: scale(0.98);
+      background: #ea580c;
+    }
+
+    .btn-purple {
+      background: #9333ea;
+      color: white;
+      font-weight: 600;
+      padding: 10px 16px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.2s;
+      font-size: 14px;
+      width: 100%;
+      display: block;
+    }
+    
+    .btn-purple:active {
+      transform: scale(0.98);
+      background: #7e22ce;
+    }
+
+    .btn-green {
+      background: #16a34a;
+      color: white;
+      font-weight: 600;
+      padding: 10px 16px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.2s;
+      font-size: 14px;
+      width: 100%;
+      display: block;
+    }
+    
+    .btn-green:active {
+      transform: scale(0.98);
+      background: #15803d;
+    }
+    
+    .btn-small {
+      padding: 6px 12px;
+      font-size: 12px;
+      width: auto;
+      display: inline-block;
+    }
+    
+    .input-field {
+      width: 100%;
+      padding: 10px 12px;
+      border: 2px solid #e5e7eb;
+      border-radius: 8px;
+      font-size: 14px;
+      transition: all 0.2s;
+    }
+    
+    .input-field:focus {
+      outline: none;
+      border-color: #3b82f6;
+      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+    }
+    
+    .form-label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: #374151;
+      margin-bottom: 6px;
+    }
+    
+    .form-group {
+      margin-bottom: 12px;
+    }
+    
+    .customer-item {
+      padding: 12px;
+      border: 2px solid #e5e7eb;
+      border-radius: 8px;
+      margin-bottom: 8px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    
+    .customer-item:active {
+      transform: scale(0.98);
+      background: #f9fafb;
+      border-color: #3b82f6;
+    }
+    
+    .customer-name {
+      font-size: 15px;
+      font-weight: 700;
+      color: #1f2937;
+      margin-bottom: 4px;
+    }
+    
+    .customer-info {
+      font-size: 12px;
+      color: #6b7280;
+      line-height: 1.5;
+    }
+    
+    .reminder-item, .birthday-item {
+      padding: 10px 12px;
+      border-radius: 8px;
+      margin-bottom: 8px;
+      background: white;
+      border: 2px solid #e5e7eb;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      cursor: pointer;
+      transition: border-color .2s, background .2s, transform .15s;
+    }
+
+    .reminder-item:hover, .birthday-item:hover,
+    .reminder-item:focus-visible, .birthday-item:focus-visible {
+      border-color: #3b82f6;
+      background: #eff6ff;
+      outline: none;
+      transform: translateY(-1px);
+    }
+    
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: 700;
+      min-width: 0;
+      max-width: 100%;
+      white-space: normal;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+    .reminder-item > .badge, .birthday-item > .badge {
+      flex: 0 0 auto;
+      width: fit-content;
+      max-width: 45%;
+      margin-left: 8px;
+      text-align: center;
+    }
+    
+    .badge-red {
+      background: #dc2626;
+      color: white;
+    }
+    
+    .badge-orange {
+      background: #f97316;
+      color: white;
+    }
+    
+    .badge-yellow {
+      background: #eab308;
+      color: white;
+    }
+    
+    .badge-blue {
+      background: #3b82f6;
+      color: white;
+    }
+    
+    .badge-gray {
+      background: #6b7280;
+      color: white;
+    }
+    
+    .modal {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 1000;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+    
+    .modal-content {
+      background: white;
+      min-height: 100%;
+      padding-bottom: 20px;
+    }
+    
+    .modal-header {
+      position: sticky;
+      top: 0;
+      background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+      color: white;
+      padding: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 10;
+    }
+    
+    .modal-title {
+      font-size: 18px;
+      font-weight: 700;
+    }
+    
+    .close-btn {
+      background: rgba(255, 255, 255, 0.2);
+      border: none;
+      color: white;
+      font-size: 24px;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      line-height: 1;
+    }
+    
+    .close-btn:active {
+      background: rgba(255, 255, 255, 0.3);
+    }
+    
+    .policy-item {
+      border: 2px solid #e5e7eb;
+      border-radius: 8px;
+      padding: 12px;
+      margin-bottom: 8px;
+      background: white;
+      transition: all 0.2s;
+    }
+    
+    .policy-item.selected {
+      border-color: #3b82f6;
+      background: #eff6ff;
+    }
+    
+    .policy-header {
+      font-size: 14px;
+      font-weight: 700;
+      color: #1f2937;
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .policy-info {
+      font-size: 12px;
+      color: #6b7280;
+      line-height: 1.6;
+    }
+    
+    .section-divider {
+      height: 12px;
+      background: #f9fafb;
+      margin: 16px -16px;
+    }
+    
+    .hidden {
+      display: none !important;
+    }
+    
+    .empty-state {
+      text-align: center;
+      padding: 24px 16px;
+      color: #9ca3af;
+      font-size: 13px;
+    }
+    
+    .btn-group {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    
+    textarea.input-field {
+      min-height: 96px;
+      resize: vertical;
+      line-height: 1.6;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+      max-width: 100%;
+    }
+
+    /* 提醒及會面筆記的長文字在任何螢幕寬度都不可突破卡片。 */
+    .long-text-item,
+    .long-text-content,
+    #customer-reminders-list,
+    #customer-notes-list {
+      min-width: 0;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+    .long-text-content {
+      white-space: pre-wrap;
+      line-height: 1.6;
+    }
+
+    /* 大量記錄只在列表本身捲動，避免整個客戶明細彈窗被無限拉長。 */
+    #customer-reminders-list,
+    #customer-notes-list {
+      max-height: 42vh;
+      overflow-y: auto;
+      overflow-x: hidden;
+      padding-right: 4px;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior: contain;
+      scrollbar-width: thin;
+    }
+    
+    .pagination {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    
+    .pagination button {
+      padding: 6px 12px;
+      border: 2px solid #e5e7eb;
+      border-radius: 6px;
+      background: white;
+      color: #374151;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 12px;
+      touch-action: manipulation;
+      position: relative;
+      z-index: 2;
+      min-width: 76px;
+      min-height: 40px;
+      pointer-events: auto;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    
+    .pagination button:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+    
+    .pagination button:active:not(:disabled) {
+      background: #f9fafb;
+    }
+    
+    .search-box {
+      margin-bottom: 12px;
+    }
+    
+    .toast {
+      position: fixed;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #3b82f6;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      z-index: 9999;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      font-size: 14px;
+      max-width: calc(100% - 32px);
+      animation: slideDown 0.3s ease;
+    }
+    
+    @keyframes slideDown {
+      from {
+        opacity: 0;
+        transform: translateX(-50%) translateY(-20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+      }
+    }
+
+    .confirm-dialog {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: white;
+      padding: 24px;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+      z-index: 10000;
+      max-width: 90%;
+      width: 360px;
+    }
+
+    .confirm-backdrop {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0,0,0,0.5);
+      z-index: 9999;
+    }
+
+    .customer-info-card {
+      position: relative;
+    }
+
+    .customer-info-actions {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+    }
+
+    .whatsapp-action {
+      width: 42px;
+      height: 42px;
+      border: none;
+      border-radius: 50%;
+      background: #25d366;
+      color: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 3px 8px rgba(37, 211, 102, .35);
+      transition: transform .15s ease, background .15s ease;
+    }
+
+    .whatsapp-action:hover, .whatsapp-action:focus-visible {
+      background: #1ebe5d;
+      transform: translateY(-1px);
+      outline: none;
+    }
+
+    .whatsapp-action:disabled {
+      background: #cbd5e1;
+      box-shadow: none;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .whatsapp-action svg {
+      width: 23px;
+      height: 23px;
+      fill: currentColor;
+    }
+
+    .whatsapp-menu {
+      position: absolute;
+      top: 48px;
+      right: 0;
+      z-index: 20;
+      width: 190px;
+      padding: 6px;
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      box-shadow: 0 8px 22px rgba(15, 23, 42, .18);
+    }
+
+    .whatsapp-menu button {
+      width: 100%;
+      border: 0;
+      background: transparent;
+      padding: 10px 12px;
+      border-radius: 7px;
+      text-align: left;
+      color: #1f2937;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    .whatsapp-menu button:hover, .whatsapp-menu button:focus-visible {
+      background: #f0fdf4;
+      color: #15803d;
+      outline: none;
+    }
+
+    .report-page-image {
+      width: min(800px, 100%);
+      height: auto;
+      display: block;
+      margin: 0 auto 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 24px rgba(0,0,0,.5);
+    }
+
+    .loading-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(255, 255, 255, 0.95);
+      z-index: 10000;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .spinner {
+      border: 4px solid #e5e7eb;
+      border-top: 4px solid #3b82f6;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      animation: spin 1s linear infinite;
+    }
+
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    /* 登入頁固定間距：不依賴外部 CSS 檔案或瀏覽器預設樣式。 */
+    #login-screen > .card,
+    #admin-login-screen > .card,
+    #reset-password-screen > .card,
+    #change-password-screen > .card {
+      width: 100%;
+    }
+
+    #login-screen .mt-3,
+    #admin-login-screen .mt-3,
+    #reset-password-screen .mt-3,
+    #change-password-screen .mt-3 {
+      margin-top: 12px;
+    }
+
+    #login-screen .pt-3,
+    #admin-login-screen .pt-3,
+    #reset-password-screen .pt-3,
+    #change-password-screen .pt-3 {
+      padding-top: 12px;
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="/_sdk/element_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full bg-gray-50">
+  <!-- 主介面使用 body 的自然頁面滾動，避免手機在巢狀 overflow 容器底部吞掉分頁點擊。 -->
+  <main class="w-full">
+   <div class="max-w-md mx-auto p-4"><!-- 載入畫面 -->
+    <div id="loading-screen" class="loading-overlay">
+     <div class="spinner"></div>
+     <p class="mt-4 text-gray-600 font-semibold">正在連接數據庫...</p>
+    </div><!-- 登入畫面 -->
+    <div id="login-screen" class="hidden min-h-screen flex items-center justify-center">
+     <div class="card w-full">
+      <div class="card-body">
+       <h1 class="text-2xl font-bold text-center mb-2 text-black">專業客戶管理系統</h1>
+       <p class="text-gray-600 text-center mb-6 text-sm">請輸入員工編號和密碼登入</p>
+       <form id="login-form" class="space-y-4">
+        <div class="form-group"><label for="employee-id" class="form-label">員工編號</label> <input type="text" id="employee-id" class="input-field" placeholder="請輸入員工編號" required autocomplete="username">
+        </div>
+        <div class="form-group"><label for="password" class="form-label">密碼</label> <input type="password" id="password" class="input-field" placeholder="請輸入密碼" required autocomplete="current-password">
+        </div><button type="submit" class="btn-primary">登入</button>
+       </form>
+       <div class="mt-3"><button type="button" id="forgot-password-btn" class="btn-secondary" style="background: #6b7280; color: white; border: none;">忘記密碼？</button>
+       </div>
+       <div class="mt-3 pt-3 border-t-2 border-gray-200"><button type="button" id="admin-mode-btn" class="btn-secondary" style="background: #9333ea; color: white; border: none;">管理模式</button>
+       </div>
+      </div>
+     </div>
+    </div><!-- 管理員登入畫面 -->
+    <div id="admin-login-screen" class="hidden min-h-screen flex items-center justify-center">
+     <div class="card w-full">
+      <div class="card-body">
+       <h2 class="text-xl font-bold text-gray-800 mb-4 text-center">管理員登入</h2>
+       <form id="admin-login-form" class="space-y-3">
+        <div class="form-group"><label for="admin-email" class="form-label">管理員電郵</label> <input type="email" id="admin-email" class="input-field" placeholder="請輸入管理員電郵" required autocomplete="username">
+        </div>
+        <div class="form-group"><label for="admin-password" class="form-label">管理員密碼</label> <input type="password" id="admin-password" class="input-field" placeholder="請輸入管理員密碼" required autocomplete="current-password">
+        </div>
+        <div class="btn-group"><button type="submit" class="btn-primary">登入</button> <button type="button" id="cancel-admin-login-btn" class="btn-secondary">取消</button>
+        </div>
+       </form>
+      </div>
+     </div>
+    </div><!-- 重設密碼畫面 -->
+    <div id="reset-password-screen" class="hidden min-h-screen flex items-center justify-center">
+     <div class="card w-full">
+      <div class="card-body">
+       <h2 class="text-xl font-bold text-gray-800 mb-4 text-center">重設密碼</h2>
+       <p class="text-sm text-gray-600 mb-4 text-center">輸入員工編號提交重設密碼申請</p>
+       <form id="reset-password-form" class="space-y-3">
+        <div class="form-group"><label for="reset-employee-id" class="form-label">員工編號</label> <input type="text" id="reset-employee-id" class="input-field" placeholder="請輸入員工編號" required>
+        </div>
+        <div class="btn-group"><button type="submit" class="btn-primary">提交申請</button> <button type="button" id="cancel-reset-password-btn" class="btn-secondary">取消</button>
+        </div>
+       </form>
+      </div>
+     </div>
+    </div><!-- 首次登入修改密碼畫面 -->
+    <div id="change-password-screen" class="hidden min-h-screen flex items-center justify-center">
+     <div class="card w-full">
+      <div class="card-body">
+       <h2 class="text-xl font-bold text-gray-800 mb-2 text-center">設定新密碼</h2>
+       <p class="text-sm text-gray-600 mb-4 text-center">首次登入請設定您的個人密碼</p>
+       <form id="change-password-form" class="space-y-3">
+        <div class="form-group"><label for="new-password" class="form-label">新密碼（最少6個字元）</label> <input type="password" id="new-password" class="input-field" placeholder="請輸入新密碼" required minlength="6" autocomplete="new-password">
+        </div>
+        <div class="form-group"><label for="confirm-password" class="form-label">確認新密碼</label> <input type="password" id="confirm-password" class="input-field" placeholder="請再次輸入新密碼" required minlength="6" autocomplete="new-password">
+        </div><button type="submit" class="btn-primary">確認設定</button>
+       </form>
+      </div>
+     </div>
+    </div><!-- 管理模式主畫面 -->
+    <div id="admin-screen" class="hidden pb-6">
+     <div class="card">
+      <div class="card-body">
+       <h1 class="text-xl font-bold text-black mb-2">系統管理模式</h1>
+       <p class="text-sm text-gray-600 mb-3">顧問帳號管理</p><button type="button" id="logout-admin-btn" class="btn-secondary">返回登入</button>
+      </div>
+     </div>
+     <div class="card">
+      <div class="card-header">
+       👤 顧問資料
+      </div>
+      <div class="card-body">
+       <form id="admin-advisor-form" class="space-y-3">
+        <div class="form-group"><label for="admin-advisor-name" class="form-label">顧問姓名</label> <input type="text" id="admin-advisor-name" class="input-field" placeholder="請輸入顧問姓名" required>
+        </div>
+        <div class="form-group"><label for="admin-advisor-employee-id" class="form-label">員工編號</label> <input type="text" id="admin-advisor-employee-id" class="input-field" placeholder="請輸入員工編號" required>
+        </div>
+        <div class="form-group"><label for="admin-advisor-phone" class="form-label">聯絡電話</label> <input type="tel" id="admin-advisor-phone" class="input-field" placeholder="請輸入聯絡電話">
+        </div>
+        <div class="form-group"><label for="admin-advisor-email" class="form-label">電子郵件</label> <input type="email" id="admin-advisor-email" class="input-field" placeholder="請輸入電子郵件">
+        </div><button type="submit" class="btn-primary">建立帳號</button>
+       </form>
+      </div>
+     </div>
+     <div class="card">
+      <div class="card-header">
+       📲 重設密碼
+      </div>
+      <div class="card-body">
+       <p class="text-sm text-gray-600 mb-3">顧問提交忘記密碼申請後，會在此等待管理員確認。批准後產生的臨時密碼有效 24 小時，並只可使用一次。</p>
+       <div id="password-reset-requests-list"></div>
+      </div>
+     </div>
+     <div class="card">
+      <div class="card-header">
+       👥 顧問列表
+      </div>
+      <div class="card-body">
+       <div class="search-box"><input type="text" id="advisor-search" class="input-field" placeholder="搜尋顧問姓名或員工編號">
+       </div>
+       <div id="advisors-list"></div>
+       <div id="advisors-pagination" class="pagination"></div>
+      </div>
+     </div>
+    </div><!-- 編輯顧問資料畫面 -->
+    <div id="advisor-form-screen" class="hidden min-h-screen flex items-center justify-center">
+     <div class="card w-full">
+      <div class="card-body">
+       <h2 id="advisor-form-title" class="text-xl font-bold text-gray-800 mb-4">編輯顧問資料</h2>
+       <form id="advisor-form" class="space-y-3">
+        <div class="form-group"><label for="advisor-name" class="form-label">顧問姓名</label> <input type="text" id="advisor-name" class="input-field" placeholder="請輸入姓名" required>
+        </div>
+        <div class="form-group"><label for="advisor-phone" class="form-label">聯絡電話</label> <input type="tel" id="advisor-phone" class="input-field" placeholder="請輸入電話號碼">
+        </div>
+        <div class="form-group"><label for="advisor-email" class="form-label">電子郵件</label> <input type="email" id="advisor-email" class="input-field" placeholder="請輸入電子郵件">
+        </div>
+        <div class="btn-group"><button type="submit" class="btn-primary">儲存</button> <button type="button" id="cancel-advisor-form-btn" class="btn-secondary">取消</button>
+        </div>
+       </form>
+      </div>
+     </div>
+    </div><!-- 主系統畫面 -->
+    <div id="main-screen" class="hidden pb-6"><!-- 系統標題和歡迎信息 -->
+     <div class="card">
+      <div class="card-body">
+       <h1 class="text-xl font-bold text-black">專業客戶管理系統</h1>
+       <p class="text-sm text-gray-600 mt-1">歡迎回來，<span id="current-advisor-name" class="font-semibold text-gray-900"></span></p>
+       <div class="btn-group mt-3"><button type="button" id="edit-current-advisor-btn" class="btn-secondary">編輯顧問資料</button> <button type="button" id="logout-btn" class="btn-danger">登出</button>
+       </div>
+      </div>
+     </div><!-- 新增客戶 -->
+     <div class="card">
+      <div class="card-header">
+       👤 客戶資料
+      </div>
+      <div class="card-body">
+       <form id="customer-form" class="space-y-3">
+        <div class="form-group"><label for="customer-name" class="form-label">客戶姓名</label> <input type="text" id="customer-name" class="input-field" placeholder="請輸入客戶姓名" required>
+        </div>
+        <div class="form-group"><label for="customer-birthdate" class="form-label">出生日期</label> <input type="date" id="customer-birthdate" class="input-field">
+        </div>
+        <div class="form-group"><label for="customer-phone" class="form-label">聯絡電話</label> <input type="tel" id="customer-phone" class="input-field" placeholder="請輸入聯絡電話">
+        </div><button type="submit" class="btn-primary">新增客戶</button>
+       </form>
+      </div>
+     </div><!-- 提醒事項 -->
+     <div class="card">
+      <div class="card-header">
+       ⏰ 提醒事項
+      </div>
+      <div class="card-body">
+       <div id="reminders-list"></div>
+      </div>
+     </div><!-- 最近生日 -->
+     <div class="card">
+      <div class="card-header">
+       🎂 最近生日
+      </div>
+      <div class="card-body">
+       <div id="birthdays-list"></div>
+      </div>
+     </div><!-- 客戶清單 -->
+     <div class="card">
+      <div class="card-header">
+       📑 客戶清單
+      </div>
+      <div class="card-body">
+       <div class="search-box"><input type="text" id="customer-search" class="input-field" placeholder="搜尋客戶姓名">
+       </div>
+       <div id="customers-list"></div>
+       <div id="customers-pagination" class="pagination"></div>
+      </div>
+     </div>
+    </div><!-- 客戶保單明細模態框 -->
+    <div id="customer-modal" class="modal hidden">
+     <div class="modal-content">
+      <div class="modal-header"><span class="modal-title">📊 客戶保單明細</span> <button type="button" class="close-btn" id="close-customer-modal-btn">×</button>
+      </div>
+      <div style="padding: 16px;"><!-- 客戶資訊 -->
+       <div class="card customer-info-card">
+        <div class="card-body">
+         <div id="modal-customer-info"></div>
+         <div class="customer-info-actions">
+          <button id="whatsapp-action-btn" class="whatsapp-action" type="button" aria-label="開啟 WhatsApp" title="開啟 WhatsApp">
+           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.82 11.82 0 0 0 12.08 0C5.56 0 .25 5.31.25 11.83c0 2.08.54 4.11 1.57 5.9L.17 24l6.42-1.62a11.8 11.8 0 0 0 5.49 1.35h.01c6.52 0 11.83-5.31 11.83-11.83 0-3.16-1.23-6.13-3.4-8.42ZM12.09 21.7h-.01a9.82 9.82 0 0 1-5.01-1.37l-.36-.21-3.81.96 1.02-3.72-.23-.38a9.85 9.85 0 1 1 8.4 4.72Zm5.4-7.38c-.3-.15-1.78-.88-2.05-.98-.28-.1-.48-.15-.69.15-.2.3-.79.98-.97 1.18-.18.2-.36.23-.66.08-.3-.15-1.28-.47-2.44-1.5-.9-.8-1.51-1.78-1.69-2.08-.18-.3-.02-.46.13-.61.13-.13.3-.36.45-.54.15-.18.2-.3.3-.5.1-.2.05-.38-.03-.53-.08-.15-.69-1.66-.94-2.27-.25-.59-.5-.51-.69-.52h-.59c-.2 0-.53.08-.81.38-.28.3-1.06 1.04-1.06 2.54s1.09 2.95 1.24 3.15c.15.2 2.14 3.27 5.19 4.59.73.32 1.3.51 1.74.65.73.23 1.39.2 1.91.12.58-.09 1.78-.73 2.03-1.43.25-.7.25-1.3.18-1.43-.08-.13-.28-.2-.58-.35Z"/></svg>
+          </button>
+          <div id="whatsapp-menu" class="whatsapp-menu hidden" role="menu" aria-label="選擇 WhatsApp 應用程式">
+           <button type="button" onclick="openCustomerWhatsApp('standard')" role="menuitem">WhatsApp</button>
+           <button type="button" onclick="openCustomerWhatsApp('business')" role="menuitem">WhatsApp Business</button>
+          </div>
+         </div>
+         <div class="btn-group"><button type="button" id="show-edit-customer-btn" class="btn-secondary">更新客戶資料</button> <button type="button" id="delete-current-customer-btn" class="btn-danger">刪除</button>
+         </div>
+        </div>
+       </div><!-- 新增保單 -->
+       <div class="card">
+        <div class="card-header">
+         📝 保單資料
+        </div>
+        <div class="card-body">
+         <form id="policy-form">
+          <div class="form-group"><label for="policy-number" class="form-label" id="policy-number-label">保單號碼</label> <input type="text" id="policy-number" class="input-field" placeholder="請輸入保單號碼">
+          </div>
+          <div class="form-group"><label for="insurance-company" class="form-label">保險公司</label> <select id="insurance-company" class="input-field"> <option value="">請選擇</option> <option value="友邦 AIA">友邦 AIA</option> <option value="安盛 AXA">安盛 AXA</option> <option value="藍十字 Blue Cross">藍十字 Blue Cross</option> <option value="中銀人壽 BOC Life">中銀人壽 BOC Life</option> <option value="保泰 Bowtie">保泰 Bowtie</option> <option value="保柏 Bupa">保柏 Bupa</option> <option value="中國人壽 China Life">中國人壽 China Life</option> <option value="周大福人壽 CTF Life">周大福人壽 CTF Life</option> <option value="安達人壽 Chubb">安達人壽 Chubb</option> <option value="信諾 Cigna">信諾 Cigna</option> <option value="富邦人壽 Fubon">富邦人壽 Fubon</option> <option value="富衛人壽 FWD">富衛人壽 FWD</option> <option value="忠意人壽 Generali">忠意人壽 Generali</option> <option value="恒生保險 Hang Seng Insurance">恒生保險 Hang Seng Insurance</option> <option value="恒安標準人壽 Heng An Standard Life">恒安標準人壽 Heng An Standard Life</option> <option value="香港人壽 Hong Kong Life">香港人壽 Hong Kong Life</option> <option value="滙豐保險 HSBC Life">滙豐保險 HSBC Life</option> <option value="宏利 Manulife">宏利 Manulife</option> <option value="保誠 Prudential">保誠 Prudential</option> <option value="永明 Sun Life">永明 Sun Life</option> <option value="立橋人壽 Well Link">立橋人壽 Well Link</option> <option value="萬通 YF Life">萬通 YF Life</option> <option value="蘇黎世 Zurich">蘇黎世 Zurich</option> <option value="其他">其他</option> </select>
+          </div>
+          <div id="custom-insurance-container" class="form-group hidden"><label for="custom-insurance" class="form-label">自訂保險公司</label> <input type="text" id="custom-insurance" class="input-field" placeholder="請輸入保險公司名稱">
+          </div>
+          <div class="form-group"><label for="policy-type" class="form-label">保單類型</label> <select id="policy-type" class="input-field"> <option value="">請選擇</option> <option value="人壽">人壽</option> <option value="危疾">危疾</option> <option value="醫療">醫療</option> <option value="意外">意外</option> <option value="儲蓄">儲蓄</option> <option value="投資">投資</option> <option value="年金">年金</option> <option value="強積金">強積金</option> <option value="其他">其他</option> </select>
+          </div>
+          <div id="custom-type-container" class="form-group hidden"><label for="custom-type" class="form-label">自訂保單類型</label> <input type="text" id="custom-type" class="input-field" placeholder="請輸入保單類型">
+          </div>
+          <div class="form-group"><label for="plan-name" class="form-label">計劃名稱</label> <select id="plan-name" class="input-field"> <option value="">請選擇</option> <option value="裕悅綻保障投資相連計劃">裕悅綻保障投資相連計劃</option> <option value="薪火傳承環球終身保險計劃">薪火傳承環球終身保險計劃</option> <option value="鑄富世代環球終身保險計劃">鑄富世代環球終身保險計劃</option> <option value="摯護動意外保險計劃">摯護動意外保險計劃</option> <option value="家傳戶曉終身保險計劃">家傳戶曉終身保險計劃</option> <option value="摯守護危疾保險計劃">摯守護危疾保險計劃</option> <option value="月悅出息終身享保險計劃">月悅出息終身享保險計劃</option> <option value="寰御安心環球終身保險計劃">寰御安心環球終身保險計劃</option> <option value="百年傳承終身保險計劃 II">百年傳承終身保險計劃 II</option> <option value="安年保定期人壽保險計劃">安年保定期人壽保險計劃</option> <option value="薈富萬用人壽保險計劃">薈富萬用人壽保險計劃</option> <option value="自選無憂壽險計劃">自選無憂壽險計劃</option> <option value="精選目標五年保險計劃">精選目標五年保險計劃</option> <option value="危疾188終身保險計劃">危疾188終身保險計劃</option> <option value="中銀亞洲醫療保障計劃">中銀亞洲醫療保障計劃</option> <option value="中銀環球醫療保障計劃">中銀環球醫療保障計劃</option> <option value="非凡人生特級終身壽險計劃">非凡人生特級終身壽險計劃</option> <option value="守躍保險計劃">守躍保險計劃</option> <option value="非凡守護危疾保險計劃">非凡守護危疾保險計劃</option> <option value="非凡即享年金保險計劃">非凡即享年金保險計劃</option> <option value="目標三年保險計劃">目標三年保險計劃</option> <option value="中銀人壽延期年金計劃 (固定年期)">中銀人壽延期年金計劃 (固定年期)</option> <option value="中銀人壽延期年金計劃 (終身)">中銀人壽延期年金計劃 (終身)</option> <option value="中銀人壽標準自願醫保">中銀人壽標準自願醫保</option> <option value="守護伴您保險計劃">守護伴您保險計劃</option> <option value="保柏非凡自願醫保計劃">保柏非凡自願醫保計劃</option> <option value="守護未來終身保險計劃">守護未來終身保險計劃</option> <option value="盛世傳承萬用保險計劃 II">盛世傳承萬用保險計劃 II</option> <option value="綻放人生收益保險計劃 (簡易版)">綻放人生收益保險計劃 (簡易版)</option> <option value="非凡守護靈活自願醫保">非凡守護靈活自願醫保</option> <option value="薪粹傳承環球終身保險計劃">薪粹傳承環球終身保險計劃</option> <option value="其他">其他</option> </select>
+          </div>
+          <div id="custom-plan-container" class="form-group hidden"><label for="custom-plan" class="form-label">自訂計劃名稱</label> <input type="text" id="custom-plan" class="input-field" placeholder="請輸入計劃名稱">
+          </div>
+          <div class="form-group"><label for="insured-name" class="form-label">受保人</label> <input type="text" id="insured-name" class="input-field" placeholder="請輸入受保人姓名">
+          </div>
+          <div class="form-group"><label for="beneficiary" class="form-label">受益人</label> <input type="text" id="beneficiary" class="input-field" placeholder="請輸入受益人">
+          </div>
+          <div class="form-group"><label for="start-date" class="form-label">保單日期</label> <input type="date" id="start-date" class="input-field">
+          </div>
+          <div class="form-group"><label for="currency" class="form-label">保單貨幣</label> <select id="currency" class="input-field"> <option value="">請選擇</option> <option value="港元">港元</option> <option value="美元">美元</option> <option value="人民幣">人民幣</option> <option value="其他">其他</option> </select>
+          </div>
+          <div id="custom-currency-container" class="form-group hidden"><label for="custom-currency" class="form-label">自訂貨幣</label> <input type="text" id="custom-currency" class="input-field" placeholder="請輸入貨幣">
+          </div>
+          <div class="form-group"><label for="coverage-amount" class="form-label">保障金額</label> <input type="number" id="coverage-amount" class="input-field" placeholder="請輸入金額" step="0.01">
+          </div>
+          <div class="form-group"><label for="premium" class="form-label">每期保費</label> <input type="number" id="premium" class="input-field" placeholder="請輸入保費" step="0.01">
+          </div>
+          <div class="form-group"><label for="payment-term" class="form-label">供款年期</label> <select id="payment-term" class="input-field"> <option value="">請選擇</option> <option value="躉繳">躉繳</option> <option value="2年">2年</option> <option value="3年">3年</option> <option value="5年">5年</option> <option value="10年">10年</option> <option value="15年">15年</option> <option value="20年">20年</option> <option value="25年">25年</option> <option value="終身">終身</option> <option value="其他">其他</option> </select>
+          </div>
+          <div id="custom-payment-term-container" class="form-group hidden"><label for="custom-payment-term" class="form-label">自訂供款年期</label> <input type="text" id="custom-payment-term" class="input-field" placeholder="請輸入供款年期">
+          </div>
+          <div class="form-group"><label for="payment-frequency" class="form-label">繳費方式</label> <select id="payment-frequency" class="input-field"> <option value="">請選擇</option> <option value="預繳">預繳</option> <option value="月繳">月繳</option> <option value="季繳">季繳</option> <option value="半年繳">半年繳</option> <option value="年繳">年繳</option> <option value="保單抵押">保單抵押</option> <option value="保費融資">保費融資</option> </select>
+          </div><button type="submit" id="submit-policy-btn" class="btn-orange">新增保單</button>
+         </form>
+        </div>
+       </div><!-- 保單列表 -->
+       <div class="card">
+        <div class="card-header">
+         📄 保單列表
+        </div>
+        <div class="card-body">
+         <div id="policy-buttons-container" class="btn-group mb-3"></div>
+         <div id="policies-list"></div>
+        </div>
+       </div><!-- 提醒事項 -->
+       <div class="card">
+        <div class="card-header">
+         ⏰ 提醒事項
+        </div>
+        <div class="card-body">
+         <form id="reminder-form" class="space-y-3 mb-4">
+          <div class="form-group"><label for="reminder-date" class="form-label">提醒日期</label> <input type="date" id="reminder-date" class="input-field" required>
+          </div>
+          <div class="form-group"><label for="reminder-content" class="form-label">提醒內容</label> <textarea id="reminder-content" class="input-field" placeholder="請輸入提醒內容" required></textarea>
+          </div><button type="submit" class="btn-primary">新增提醒</button>
+         </form>
+         <div class="section-divider"></div>
+         <div id="customer-reminders-list" class="mt-4"></div>
+        </div>
+       </div><!-- 會面筆記 -->
+       <div class="card">
+        <div class="card-header">
+         📌 會面筆記
+        </div>
+        <div class="card-body">
+         <form id="note-form" class="space-y-3 mb-4">
+          <div class="form-group"><label for="note-date" class="form-label">會面日期</label> <input type="date" id="note-date" class="input-field" required>
+          </div>
+          <div class="form-group"><label for="note-content" class="form-label">會面內容</label> <textarea id="note-content" class="input-field" placeholder="請輸入會面內容" required></textarea>
+          </div><button type="submit" class="btn-green">新增筆記</button>
+         </form>
+         <div class="section-divider"></div>
+         <div id="customer-notes-list" class="mt-4"></div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div><!-- 編輯客戶模態框 -->
+    <div id="edit-customer-modal" class="modal hidden">
+     <div class="modal-content">
+      <div class="modal-header"><span class="modal-title">更新客戶資料</span> <button type="button" class="close-btn" id="close-edit-customer-btn">×</button>
+      </div>
+      <div style="padding: 16px;">
+       <div class="card">
+        <div class="card-body">
+         <form id="edit-customer-form" class="space-y-3">
+          <div class="form-group"><label for="edit-customer-name" class="form-label">客戶姓名</label> <input type="text" id="edit-customer-name" class="input-field" placeholder="請輸入客戶姓名" required>
+          </div>
+          <div class="form-group"><label for="edit-customer-birthdate" class="form-label">出生日期</label> <input type="date" id="edit-customer-birthdate" class="input-field">
+          </div>
+          <div class="form-group"><label for="edit-customer-phone" class="form-label">聯絡電話</label> <input type="tel" id="edit-customer-phone" class="input-field" placeholder="請輸入聯絡電話">
+          </div>
+          <div class="btn-group"><button type="submit" class="btn-primary">儲存</button> <button type="button" id="cancel-edit-customer-btn" class="btn-secondary">取消</button>
+          </div>
+         </form>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </main>
+  <script>
+    // Firebase 配置
+    const FIREBASE_CONFIG = {
+      apiKey: "AIzaSyBBxewVNT6jqHsrVKTyMvOfU4pMxcfkGw0",
+      authDomain: "client-system-3f29c.firebaseapp.com",
+      projectId: "client-system-3f29c",
+      storageBucket: "client-system-3f29c.firebasestorage.app",
+      messagingSenderId: "905875758888",
+      appId: "1:905875758888:web:ca89c4aeea2dff2636ba1d"
+    };
+
+    let db = null;
+    let auth = null;
+    let firebaseInitialized = false;
+    let unsubscribeFunctions = []; // 儲存所有監聽器的取消函數
+
+    // 管理員身份由 Firebase Authentication 驗證；此 UID 只作為白名單文件路徑，並非密碼。
+    const ADMIN_AUTH_UID = 'dcDZBiRsp1ZYxIJgaLDssZSuEvF3';
+    const DEFAULT_ADVISOR_PASSWORD = 'Astragroup2024';
+    const TEMP_PASSWORD_VALIDITY_MS = 24 * 60 * 60 * 1000;
+    
+    function debounce(func, wait) {
+      let timeout;
+      const executedFunction = function(...args) {
+        const later = () => {
+          clearTimeout(timeout);
+          timeout = null;
+          func(...args);
+        };
+        clearTimeout(timeout);
+        timeout = setTimeout(later, wait);
+      };
+      // 讓需要即時執行的操作（例如分頁）可以取消尚未執行的搜尋重繪。
+      executedFunction.cancel = () => {
+        if (timeout !== null) {
+          clearTimeout(timeout);
+          timeout = null;
+        }
+      };
+      return executedFunction;
+    }
+    
+    let advisorsCache = [];
+    let customersCache = [];
+    let policiesCache = [];
+    let remindersCache = [];
+    let notesCache = [];
+    let passwordResetRequestsCache = [];
+    
+    let currentAdvisorId = null;
+    let selectedCustomerId = null;
+    let editingAdvisorId = null;
+    let editingPolicyId = null;
+    let currentPage = 1;
+    let itemsPerPage = 8;
+    let filteredCustomers = [];
+    let isSelectMode = false;
+    let selectedPolicies = [];
+    let tempLoginAdvisorId = null;
+    let tempLoginResetRequestId = null;
+    let currentAdvisorPage = 1;
+    let advisorsPerPage = 5;
+    let filteredAdvisors = [];
+    let activeReportImages = [];
+    let activeReportFilename = '';
+    let whatsappFallbackTimer = null;
+    const LOGIN_SESSION_STORAGE_KEY = 'astraClientSystemLoginSession';
+
+    function cancelWhatsAppFallback() {
+      if (whatsappFallbackTimer !== null) {
+        clearTimeout(whatsappFallbackTimer);
+        whatsappFallbackTimer = null;
+      }
+    }
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'hidden') cancelWhatsAppFallback();
+    });
+    window.addEventListener('pagehide', cancelWhatsAppFallback);
+
+    // 只保存可重新向 Firebase 驗證的顧問 ID，不保存密碼或其他敏感資料。
+    function saveLoginSession(advisorId) {
+      if (!advisorId) return;
+      try {
+        localStorage.setItem(LOGIN_SESSION_STORAGE_KEY, JSON.stringify({
+          advisorId: advisorId,
+          selectedCustomerId: selectedCustomerId || null,
+          savedAt: Date.now()
+        }));
+      } catch (error) {
+        console.warn('無法保存登入狀態，將只使用目前頁面工作階段:', error);
+      }
+    }
+
+    function clearLoginSession() {
+      try {
+        localStorage.removeItem(LOGIN_SESSION_STORAGE_KEY);
+      } catch (error) {
+        console.warn('無法清除保存的登入狀態:', error);
+      }
+    }
+
+    function readLoginSession() {
+      try {
+        const raw = localStorage.getItem(LOGIN_SESSION_STORAGE_KEY);
+        if (!raw) return null;
+        const session = JSON.parse(raw);
+        if (!session || !session.advisorId ||
+            Date.now() - Number(session.savedAt || 0) > 7 * 24 * 60 * 60 * 1000) {
+          clearLoginSession();
+          return null;
+        }
+        return session;
+      } catch (error) {
+        clearLoginSession();
+        return null;
+      }
+    }
+
+    // 優化的 Firebase 初始化函數
+    function initializeFirebase(config) {
+      try {
+        if (!firebase.apps.length) {
+          firebase.initializeApp(config);
+        }
+        auth = firebase.auth();
+        db = firebase.firestore();
+        
+        // 不啟用 IndexedDB 離線持久化，避免多分頁或舊快取造成
+        // Firestore 10.7.1「INTERNAL ASSERTION FAILED: Unexpected state」。
+        // 即時 onSnapshot 仍會直接從 Firebase 讀取最新資料，不會刪除或改變雲端資料。
+        
+        firebaseInitialized = true;
+        return true;
+      } catch (error) {
+        console.error('Firebase 初始化失敗:', error);
+        showToast('Firebase 連接失敗，請重新整理頁面');
+        return false;
+      }
+    }
+
+    function showLoading(show) {
+      const loadingScreen = document.getElementById('loading-screen');
+      if (show) {
+        loadingScreen.classList.remove('hidden');
+        loadingScreen.style.display = 'flex';
+      } else {
+        loadingScreen.classList.add('hidden');
+        loadingScreen.style.display = 'none';
+      }
+    }
+
+    // 優化的監聽器設置 - 只監聽當前顧問的資料
+    function setupListeners() {
+      if (!db) return;
+
+      // 清除所有舊的監聽器
+      unsubscribeFunctions.forEach(unsubscribe => unsubscribe());
+      unsubscribeFunctions = [];
+
+      // 顧問列表監聽（僅管理員模式需要）
+      const unsubscribeAdvisors = db.collection('advisors').onSnapshot(snapshot => {
+        advisorsCache = [];
+        snapshot.forEach(doc => {
+          advisorsCache.push({ id: doc.id, ...doc.data() });
+        });
+        passwordResetRequestsCache = advisorsCache
+          .filter(advisor => advisor.passwordResetStatus === 'pending' || advisor.passwordResetStatus === 'approved')
+          .map(advisor => ({
+            id: advisor.id,
+            advisorId: advisor.id,
+            advisorName: advisor.name || '',
+            employeeId: advisor.employeeId || '',
+            status: advisor.passwordResetStatus,
+            requestedAt: advisor.passwordResetRequestedAt,
+            tempPasswordExpiresAt: advisor.tempPasswordExpiresAt
+          }));
+        if (editingAdvisorId && !document.getElementById('advisor-form-screen').classList.contains('hidden')) {
+          return;
+        }
+        const debouncedRender = debounce(() => {
+          if (!document.getElementById('admin-screen').classList.contains('hidden')) {
+            renderAdvisorsList();
+            renderPasswordResetRequests();
+          }
+          if (currentAdvisorId && !document.getElementById('main-screen').classList.contains('hidden')) {
+            const currentAdvisor = advisorsCache.find(a => a.id === currentAdvisorId);
+            if (currentAdvisor) {
+              document.getElementById('current-advisor-name').textContent = currentAdvisor.name;
+            }
+          }
+        }, 100);
+        debouncedRender();
+      }, error => {
+        console.error('顧問監聽錯誤:', error);
+        const errorCode = error && error.code ? error.code : 'unknown-error';
+        showToast('顧問帳號資料讀取失敗（' + errorCode + '）');
+      });
+      unsubscribeFunctions.push(unsubscribeAdvisors);
+    }
+
+    // 優化的顧問資料監聽 - 只在登入後監聽當前顧問的資料
+    function setupAdvisorDataListeners(advisorId) {
+      if (!db || !advisorId) return;
+
+      // 保留顧問列表 listener；若重新登入或恢復登入，
+      // 先取消上一個顧問的 4 個資料 listener，避免重複 snapshot/render。
+      const advisorListUnsubscribe = unsubscribeFunctions[0];
+      unsubscribeFunctions.slice(1).forEach(unsubscribe => unsubscribe());
+      const persistentUnsubscribes = advisorListUnsubscribe ? [advisorListUnsubscribe] : [];
+      unsubscribeFunctions = persistentUnsubscribes;
+
+      // 客戶監聽 - 只監聽當前顧問的客戶
+      const unsubscribeCustomers = db.collection('customers')
+        .where('advisorId', '==', advisorId)
+        .onSnapshot(snapshot => {
+          customersCache = [];
+          snapshot.forEach(doc => {
+            customersCache.push({ id: doc.id, ...doc.data() });
+          });
+          const debouncedRender = debounce(() => {
+            if (currentAdvisorId && !document.getElementById('main-screen').classList.contains('hidden')) {
+              renderAllLists();
+            }
+            if (selectedCustomerId && !document.getElementById('customer-modal').classList.contains('hidden')) {
+              const customer = customersCache.find(c => c.id === selectedCustomerId);
+              if (customer) {
+                updateCustomerModalInfo(customer);
+              }
+            }
+          }, 100);
+          debouncedRender();
+      }, error => {
+        console.error('客戶監聽錯誤:', error);
+        console.error('客戶監聽詳細訊息:', error && error.message ? error.message : error);
+      });
+      unsubscribeFunctions.push(unsubscribeCustomers);
+
+      // 保單監聽 - 只監聽當前顧問的保單
+      const unsubscribePolicies = db.collection('policies')
+        .where('advisorId', '==', advisorId)
+        .onSnapshot(snapshot => {
+          policiesCache = [];
+          snapshot.forEach(doc => {
+            policiesCache.push({ id: doc.id, ...doc.data() });
+          });
+          const debouncedRender = debounce(() => {
+            if (selectedCustomerId && !document.getElementById('customer-modal').classList.contains('hidden')) {
+              renderModalPolicies();
+            }
+          }, 100);
+          debouncedRender();
+      }, error => {
+        console.error('保單監聽錯誤:', error);
+        console.error('保單監聽詳細訊息:', error && error.message ? error.message : error);
+      });
+      unsubscribeFunctions.push(unsubscribePolicies);
+
+      // 提醒監聽 - 只監聽當前顧問的提醒
+      const unsubscribeReminders = db.collection('reminders')
+        .where('advisorId', '==', advisorId)
+        .onSnapshot(snapshot => {
+          remindersCache = [];
+          snapshot.forEach(doc => {
+            remindersCache.push({ id: doc.id, ...doc.data() });
+          });
+          cleanExpiredReminders();
+          const debouncedRender = debounce(() => {
+            if (currentAdvisorId && !document.getElementById('main-screen').classList.contains('hidden')) {
+              renderRemindersList();
+            }
+            if (selectedCustomerId && !document.getElementById('customer-modal').classList.contains('hidden')) {
+              renderModalReminders();
+            }
+          }, 100);
+          debouncedRender();
+        }, error => {
+          console.error('提醒監聽錯誤:', error);
+        });
+      unsubscribeFunctions.push(unsubscribeReminders);
+
+      // 筆記監聽 - 只監聽當前顧問的筆記
+      const unsubscribeNotes = db.collection('notes')
+        .where('advisorId', '==', advisorId)
+        .onSnapshot(snapshot => {
+          notesCache = [];
+          snapshot.forEach(doc => {
+            notesCache.push({ id: doc.id, ...doc.data() });
+          });
+          const debouncedRender = debounce(() => {
+            if (selectedCustomerId && !document.getElementById('customer-modal').classList.contains('hidden')) {
+              renderModalNotes();
+            }
+          }, 100);
+          debouncedRender();
+        }, error => {
+          console.error('筆記監聽錯誤:', error);
+        });
+      unsubscribeFunctions.push(unsubscribeNotes);
+    }
+
+    function updateCustomerModalInfo(customer) {
+      const age = calculateAge(customer.birthdate);
+      const ageText = age !== null ? ' (' + age + '歲)' : '';
+      const phoneText = customer.phone ? '<div class="customer-info">聯絡電話: ' + escapeHtml(customer.phone) + '</div>' : '';
+      const whatsappBtn = document.getElementById('whatsapp-action-btn');
+      const whatsappMenu = document.getElementById('whatsapp-menu');
+
+      document.getElementById('modal-customer-info').innerHTML =
+        '<div class="customer-name" style="padding-right: 56px;">' + escapeHtml(customer.name) + '</div>' +
+        (customer.birthdate ? '<div class="customer-info">出生日期: ' + escapeHtml(customer.birthdate) + ageText + '</div>' : '') +
+        phoneText;
+
+      if (whatsappBtn) {
+        whatsappBtn.disabled = !customer.phone;
+        whatsappBtn.title = customer.phone ? '開啟 WhatsApp' : '此客戶未填寫聯絡電話';
+      }
+      if (whatsappMenu) whatsappMenu.classList.add('hidden');
+    }
+
+    function normalizeWhatsAppPhone(phone) {
+      let raw = String(phone || '').trim();
+      if (!raw) return '';
+
+      // 兼容 tel:%2B852... 等 URL 編碼電話；遇到不完整編碼時保留原始值繼續處理。
+      try {
+        raw = decodeURIComponent(raw);
+      } catch (error) {
+        console.warn('電話 URL 編碼解析失敗，改用原始格式處理');
+      }
+
+      // 移除常見分機標記，避免把分機數字一併送給 WhatsApp。
+      raw = raw.replace(/(?:ext\.?|extension|x|#)\s*=?\s*\d.*$/i, '');
+      // 國際電話常見的「(0)」是撥號提示，不應計入國際號碼。
+      raw = raw.replace(/\(\s*0\s*\)/g, '');
+
+      // 將全形及常見阿拉伯─印度數字轉為 ASCII 數字。
+      raw = raw.replace(/[０-９]/g, char => String(char.charCodeAt(0) - 0xFF10));
+      raw = raw.replace(/[٠-٩]/g, char => String(char.charCodeAt(0) - 0x0660));
+      raw = raw.replace(/[۰-۹]/g, char => String(char.charCodeAt(0) - 0x06F0));
+
+      let digits = raw.replace(/[^0-9]/g, '');
+      // 兼容 00、000852 等重複國際撥號前綴。
+      while (digits.startsWith('00')) digits = digits.slice(2);
+      if (digits.startsWith('0') && digits.slice(1, 4) === '852') digits = digits.slice(1);
+
+      // 香港電話可能儲存為 8 位本地格式（例如 98011536）、
+      // 0 開頭格式（例如 098011536），或已包含 852 國際區號。
+      if (digits.length === 8) digits = '852' + digits;
+      else if (digits.startsWith('0') && digits.length === 9) digits = '852' + digits.slice(1);
+
+      // WhatsApp 使用 E.164 格式：最多 15 位數字；至少保留 8 位才視為有效電話。
+      if (digits.length < 8 || digits.length > 15) return '';
+      return digits;
+    }
+
+    function openCustomerWhatsApp(appType) {
+      const customer = customersCache.find(c => c.id === selectedCustomerId);
+      if (!customer || !customer.phone) {
+        showToast('此客戶未填寫聯絡電話');
+        return;
+      }
+
+      const phone = normalizeWhatsAppPhone(customer.phone);
+      if (!phone) {
+        showToast('客戶電話格式不正確');
+        return;
+      }
+
+      const isBusiness = appType === 'business';
+      const scheme = isBusiness ? 'whatsapp-business://' : 'whatsapp://';
+      const appUrl = scheme + 'send?phone=' + encodeURIComponent(phone);
+      const webUrl = 'https://wa.me/' + phone;
+      const isAndroid = /Android/i.test(navigator.userAgent);
+      const isIOS = /iPhone|iPad|iPod/i.test(navigator.userAgent) ||
+        (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
+      // Android 使用套件指定的 intent，直接開啟 WhatsApp 或 WhatsApp Business App。
+      const packageName = isBusiness ? 'com.whatsapp.w4b' : 'com.whatsapp';
+      const androidIntent = 'intent://send?phone=' + encodeURIComponent(phone) +
+        '#Intent;scheme=whatsapp;package=' + packageName + ';end';
+
+      // 外部 App 返回或瀏覽器被系統回收後，可重新驗證並恢復目前顧問及客戶頁面。
+      saveLoginSession(currentAdvisorId);
+      cancelWhatsAppFallback();
+      document.getElementById('whatsapp-menu').classList.add('hidden');
+
+      if (isAndroid) {
+        window.location.href = androidIntent;
+      } else if (isIOS) {
+        // iOS 使用 App scheme；若裝置未安裝 App，再退回 WhatsApp Web。
+        window.location.href = appUrl;
+      } else {
+        // 桌面瀏覽器保留原有 App scheme，並以 WhatsApp Web 作後備。
+        window.location.href = appUrl;
+      }
+
+      // 不再用 window.location.href 導航到 wa.me，避免把本系統替換成
+      // api.whatsapp.com 中間頁。新分頁失敗時，原本的系統頁仍會保留。
+      whatsappFallbackTimer = setTimeout(() => {
+        whatsappFallbackTimer = null;
+        if (document.visibilityState === 'visible' && document.hasFocus()) {
+          const fallbackLink = document.createElement('a');
+          fallbackLink.href = webUrl;
+          fallbackLink.target = '_blank';
+          fallbackLink.rel = 'noopener noreferrer';
+          fallbackLink.style.display = 'none';
+          document.body.appendChild(fallbackLink);
+          fallbackLink.click();
+          setTimeout(() => fallbackLink.remove(), 1000);
+        }
+      }, isAndroid || isIOS ? 2500 : 1500);
+    }
+
+    async function cleanExpiredReminders() {
+      const today = getHKDate();
+      const expiredReminders = remindersCache.filter(r => {
+        const daysUntil = getDaysUntil(r.reminderDate);
+        return daysUntil < 0;
+      });
+      
+      for (const reminder of expiredReminders) {
+        try {
+          await db.collection('reminders').doc(reminder.id).delete();
+          remindersCache = remindersCache.filter(r => r.id !== reminder.id);
+        } catch (error) {
+          console.error('刪除過期提醒失敗:', error);
+        }
+      }
+    }
+
+    function getHKDate() {
+      const now = new Date();
+      const hkTime = new Date(now.toLocaleString('en-US', { timeZone: 'Asia/Hong_Kong' }));
+      hkTime.setHours(0, 0, 0, 0);
+      return hkTime;
+    }
+
+    function calculateAge(birthdate) {
+      if (!birthdate) return null;
+      const today = getHKDate();
+      const birth = new Date(birthdate + 'T00:00:00');
+      let age = today.getFullYear() - birth.getFullYear();
+      const monthDiff = today.getMonth() - birth.getMonth();
+      if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < birth.getDate())) {
+        age--;
+      }
+      return age;
+    }
+
+    function escapeHtml(value) {
+      return String(value ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    function getDaysUntil(targetDate) {
+      const today = getHKDate();
+      const target = new Date(targetDate + 'T00:00:00');
+      const diffTime = target - today;
+      const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+      return diffDays;
+    }
+
+    function getDaysUntilBirthday(birthdate) {
+      if (!birthdate) return null;
+      const today = getHKDate();
+      const birth = new Date(birthdate + 'T00:00:00');
+      const thisYearBirthday = new Date(today.getFullYear(), birth.getMonth(), birth.getDate());
+      
+      if (thisYearBirthday < today) {
+        thisYearBirthday.setFullYear(today.getFullYear() + 1);
+      }
+      
+      const diffTime = thisYearBirthday - today;
+      const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+      return diffDays;
+    }
+
+    function showConfirmDialog(message, onConfirm) {
+      const backdrop = document.createElement('div');
+      backdrop.className = 'confirm-backdrop';
+      
+      const dialog = document.createElement('div');
+      dialog.className = 'confirm-dialog';
+      dialog.innerHTML = 
+        '<div style="font-size: 16px; font-weight: 700; margin-bottom: 12px; color: #1e293b;">確認刪除</div>' +
+        '<div style="font-size: 14px; color: #6b7280; margin-bottom: 16px;">' + message + '</div>' +
+        '<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;"></div>';
+      
+      const btnContainer = dialog.querySelector('div:last-child');
+      
+      const cancelBtn = document.createElement('button');
+      cancelBtn.className = 'btn-secondary';
+      cancelBtn.textContent = '取消';
+      cancelBtn.onclick = () => {
+        document.body.removeChild(backdrop);
+        document.body.removeChild(dialog);
+      };
+      
+      const confirmBtn = document.createElement('button');
+      confirmBtn.className = 'btn-danger';
+      confirmBtn.textContent = '確定刪除';
+      confirmBtn.onclick = () => {
+        document.body.removeChild(backdrop);
+        document.body.removeChild(dialog);
+        onConfirm();
+      };
+      
+      btnContainer.appendChild(cancelBtn);
+      btnContainer.appendChild(confirmBtn);
+      
+      backdrop.onclick = () => {
+        document.body.removeChild(backdrop);
+        document.body.removeChild(dialog);
+      };
+      
+      document.body.appendChild(backdrop);
+      document.body.appendChild(dialog);
+    }
+
+    function showToast(message) {
+      const toast = document.createElement('div');
+      toast.className = 'toast';
+      toast.textContent = message;
+      document.body.appendChild(toast);
+      
+      setTimeout(() => {
+        toast.remove();
+      }, 3000);
+    }
+
+    function withTimeout(promise, timeoutMs, timeoutMessage) {
+      let timeoutId;
+      const timeoutPromise = new Promise((resolve, reject) => {
+        timeoutId = setTimeout(() => {
+          const error = new Error(timeoutMessage || 'Firebase 請求逾時');
+          error.code = 'timeout';
+          reject(error);
+        }, timeoutMs);
+      });
+      return Promise.race([promise, timeoutPromise]).finally(() => {
+        clearTimeout(timeoutId);
+      });
+    }
+
+    function hideAllScreens() {
+      document.getElementById('login-screen').classList.add('hidden');
+      document.getElementById('admin-login-screen').classList.add('hidden');
+      document.getElementById('reset-password-screen').classList.add('hidden');
+      document.getElementById('change-password-screen').classList.add('hidden');
+      document.getElementById('admin-screen').classList.add('hidden');
+      document.getElementById('advisor-form-screen').classList.add('hidden');
+      document.getElementById('main-screen').classList.add('hidden');
+    }
+
+    async function login(e) {
+      e.preventDefault();
+      const employeeId = document.getElementById('employee-id').value.trim();
+      const password = document.getElementById('password').value;
+      
+      if (!employeeId || !password) {
+        showToast('請輸入員工編號和密碼');
+        return;
+      }
+      
+      if (!db) {
+        showToast('Firebase 尚未連線完成，請稍候再試');
+        return;
+      }
+
+      showLoading(true);
+      
+      try {
+        // 直接向 Firebase 查詢指定員工編號，不依賴 advisorsCache，
+        // 同時避免讀取整個 advisors 集合而觸發 Firestore Rules 限制。
+        const snapshot = await db.collection('advisors')
+          .where('employeeId', '==', employeeId)
+          .limit(1)
+          .get();
+
+        if (snapshot.empty) {
+          showToast('員工編號不存在');
+          showLoading(false);
+          return;
+        }
+
+        const advisorDoc = snapshot.docs[0];
+        const advisor = { id: advisorDoc.id, ...advisorDoc.data() };
+
+        if (String(advisor.password ?? '') !== password) {
+          showToast('密碼錯誤');
+          showLoading(false);
+          return;
+        }
+
+        if (advisor.passwordType === 'temporary' && isTemporaryPasswordExpired(advisor)) {
+          showToast('臨時密碼已過期，請重新提交重設密碼申請');
+          showLoading(false);
+          return;
+        }
+
+        // 保留最新查到的帳號資料，讓登入後的其他畫面可以正常使用快取。
+        const cachedAdvisorIndex = advisorsCache.findIndex(a => a.id === advisor.id);
+        if (cachedAdvisorIndex >= 0) {
+          advisorsCache[cachedAdvisorIndex] = advisor;
+        } else {
+          advisorsCache.push(advisor);
+        }
+        
+        if (advisor.isFirstLogin || advisor.passwordType === 'temporary') {
+          showChangePassword(advisor.id);
+          showLoading(false);
+          return;
+        }
+        
+        currentAdvisorId = advisor.id;
+        saveLoginSession(advisor.id);
+        
+        // 設置當前顧問的資料監聽
+        setupAdvisorDataListeners(advisor.id);
+        
+        document.getElementById('current-advisor-name').textContent = advisor.name;
+        document.getElementById('login-form').reset();
+        hideAllScreens();
+        document.getElementById('main-screen').classList.remove('hidden');
+        renderAllLists();
+        showToast('登入成功');
+        showLoading(false);
+      } catch (error) {
+        console.error('Firebase 登入查詢失敗:', error);
+        const errorCode = error && error.code ? error.code : 'unknown-error';
+        const errorDetail = error && error.message ? ': ' + error.message : '';
+        const errorMessage = errorCode === 'permission-denied'
+          ? 'Firebase 權限不足（permission-denied）'
+          : '登入失敗（' + errorCode + errorDetail + '）';
+        showToast(errorMessage);
+        showLoading(false);
+      }
+    }
+
+    function showAdminLogin() {
+      hideAllScreens();
+      document.getElementById('admin-login-screen').classList.remove('hidden');
+    }
+
+    function cancelAdminLogin() {
+      document.getElementById('admin-email').value = '';
+      document.getElementById('admin-password').value = '';
+      hideAllScreens();
+      document.getElementById('login-screen').classList.remove('hidden');
+    }
+
+    async function adminLogin(e) {
+      e.preventDefault();
+      const email = document.getElementById('admin-email').value.trim();
+      const password = document.getElementById('admin-password').value;
+
+      if (!email || !password) {
+        showToast('請輸入管理員電郵及密碼');
+        return;
+      }
+      if (!auth || !db) {
+        showToast('Firebase 尚未連線完成，請稍候再試');
+        return;
+      }
+
+      showLoading(true);
+      try {
+        const credential = await withTimeout(
+          auth.signInWithEmailAndPassword(email, password),
+          15000,
+          'Firebase Authentication 連線逾時'
+        );
+        const user = credential.user;
+
+        if (!user || user.uid !== ADMIN_AUTH_UID) {
+          await auth.signOut();
+          showToast('此帳號沒有管理員權限');
+          return;
+        }
+
+        const adminDoc = await withTimeout(
+          db.collection('admins').doc(ADMIN_AUTH_UID).get(),
+          15000,
+          '管理員權限文件讀取逾時'
+        );
+        const adminData = adminDoc.exists ? adminDoc.data() : null;
+        if (!adminDoc.exists || adminData.role !== 'admin' || adminData.status !== 'active') {
+          await auth.signOut();
+          showToast('管理員權限文件不存在或已停用');
+          return;
+        }
+
+        document.getElementById('admin-login-form').reset();
+        hideAllScreens();
+        document.getElementById('admin-screen').classList.remove('hidden');
+        renderAdvisorsList();
+        renderPasswordResetRequests();
+        showToast('管理員登入成功');
+      } catch (error) {
+        console.error('Firebase 管理員登入失敗:', error);
+        const errorCode = error && error.code ? error.code : 'unknown-error';
+        const errorMessage = {
+          'auth/invalid-credential': '管理員電郵或密碼錯誤',
+          'auth/user-not-found': '管理員電郵或密碼錯誤',
+          'auth/wrong-password': '管理員電郵或密碼錯誤',
+          'auth/invalid-email': '管理員電郵格式不正確',
+          'auth/too-many-requests': '登入嘗試次數過多，請稍後再試',
+          'permission-denied': 'Firebase 權限不足，請檢查 admins 文件權限',
+          'timeout': error && error.message ? error.message : 'Firebase 連線逾時，請確認網絡及開啟方式'
+        }[errorCode] || '管理員登入失敗（' + errorCode + '）';
+        showToast(errorMessage);
+      } finally {
+        showLoading(false);
+      }
+    }
+
+    async function logoutAdmin() {
+      try {
+        if (auth) await auth.signOut();
+      } catch (error) {
+        console.warn('管理員 Firebase 登出失敗:', error);
+      }
+      document.getElementById('admin-advisor-form').reset();
+      hideAllScreens();
+      document.getElementById('login-screen').classList.remove('hidden');
+      showToast('已登出管理模式');
+    }
+
+    function showResetPassword() {
+      hideAllScreens();
+      document.getElementById('reset-password-screen').classList.remove('hidden');
+    }
+
+    function cancelResetPassword() {
+      document.getElementById('reset-password-form').reset();
+      hideAllScreens();
+      document.getElementById('login-screen').classList.remove('hidden');
+    }
+
+    function generateTemporaryPassword() {
+      const upper = 'ABCDEFGHJKLMNPQRSTUVWXYZ';
+      const lower = 'abcdefghijkmnopqrstuvwxyz';
+      const digits = '23456789';
+      const all = upper + lower + digits;
+      const randomIndex = max => {
+        const values = new Uint32Array(1);
+        crypto.getRandomValues(values);
+        return values[0] % max;
+      };
+      const characters = [
+        upper[randomIndex(upper.length)],
+        lower[randomIndex(lower.length)],
+        digits[randomIndex(digits.length)]
+      ];
+      while (characters.length < 10) characters.push(all[randomIndex(all.length)]);
+      for (let index = characters.length - 1; index > 0; index--) {
+        const swapIndex = randomIndex(index + 1);
+        [characters[index], characters[swapIndex]] = [characters[swapIndex], characters[index]];
+      }
+      return characters.join('');
+    }
+
+    function isTemporaryPasswordExpired(advisor) {
+      if (advisor.passwordType !== 'temporary') return false;
+      const expiresAt = Date.parse(advisor.tempPasswordExpiresAt || '');
+      return !Number.isFinite(expiresAt) || Date.now() >= expiresAt;
+    }
+
+    async function resetPassword(e) {
+      e.preventDefault();
+      const employeeId = document.getElementById('reset-employee-id').value.trim();
+      if (!employeeId || !db) return;
+
+      showLoading(true);
+      try {
+        const snapshot = await db.collection('advisors')
+          .where('employeeId', '==', employeeId).limit(1).get();
+        const message = '已收到重設密碼申請，請等待管理員確認';
+        if (snapshot.empty) {
+          showToast('員工編號不存在');
+          cancelResetPassword();
+          return;
+        }
+
+        const advisorDoc = snapshot.docs[0];
+        const advisorData = advisorDoc.data();
+        const existingRequest = advisorData.passwordResetStatus ? {
+          status: advisorData.passwordResetStatus,
+          tempPasswordExpiresAt: advisorData.tempPasswordExpiresAt
+        } : null;
+        const existingExpiry = existingRequest ? Date.parse(existingRequest.tempPasswordExpiresAt || '') : NaN;
+        if (existingRequest && existingRequest.status === 'pending') {
+          showToast(message);
+          cancelResetPassword();
+          return;
+        }
+        if (existingRequest && existingRequest.status === 'approved' &&
+            Number.isFinite(existingExpiry) && existingExpiry > Date.now()) {
+          showToast('此帳戶已有有效的臨時密碼，請等待管理員聯絡');
+          cancelResetPassword();
+          return;
+        }
+
+        const now = new Date().toISOString();
+        await advisorDoc.ref.update({
+          passwordResetStatus: 'pending',
+          passwordResetRequestedAt: now,
+          updatedAt: now
+        });
+        showToast(message);
+        cancelResetPassword();
+      } catch (error) {
+        console.error('提交重設密碼申請失敗:', error);
+        showToast('提交申請失敗，請稍後再試');
+      } finally {
+        showLoading(false);
+      }
+    }
+
+    function showChangePassword(advisorId) {
+      tempLoginAdvisorId = advisorId;
+      const advisor = advisorsCache.find(a => a.id === advisorId);
+      tempLoginResetRequestId = advisor && advisor.passwordType === 'temporary'
+        ? (advisor.passwordResetRequestId || advisorId) : null;
+      hideAllScreens();
+      document.getElementById('change-password-screen').classList.remove('hidden');
+    }
+
+    async function changePassword(e) {
+      e.preventDefault();
+      
+      const newPassword = document.getElementById('new-password').value;
+      const confirmPassword = document.getElementById('confirm-password').value;
+      
+      if (newPassword !== confirmPassword) {
+        showToast('兩次輸入的密碼不一致');
+        return;
+      }
+      
+      if (newPassword.length < 6) {
+        showToast('密碼長度至少需要6個字元');
+        return;
+      }
+      if (newPassword === DEFAULT_ADVISOR_PASSWORD) {
+        showToast('新密碼不可繼續使用預設密碼');
+        return;
+      }
+      
+      showLoading(true);
+      
+      try {
+        const advisor = advisorsCache.find(a => a.id === tempLoginAdvisorId);
+        if (!advisor) {
+          showToast('找不到顧問資料');
+          showLoading(false);
+          return;
+        }
+        
+        if (advisor.passwordType === 'temporary' && isTemporaryPasswordExpired(advisor)) {
+          showToast('臨時密碼已過期，請重新提交重設密碼申請');
+          showLoading(false);
+          return;
+        }
+
+        const wasTemporaryPassword = advisor.passwordType === 'temporary';
+        const resetRequestId = tempLoginResetRequestId;
+        const advisorUpdate = {
+          password: newPassword,
+          isFirstLogin: false,
+          passwordType: 'regular',
+          updatedAt: new Date().toISOString()
+        };
+        if (wasTemporaryPassword) {
+          advisorUpdate.tempPasswordExpiresAt = firebase.firestore.FieldValue.delete();
+          advisorUpdate.passwordResetRequestId = firebase.firestore.FieldValue.delete();
+          advisorUpdate.passwordResetStatus = firebase.firestore.FieldValue.delete();
+          advisorUpdate.passwordResetRequestedAt = firebase.firestore.FieldValue.delete();
+          advisorUpdate.passwordResetApprovedAt = firebase.firestore.FieldValue.delete();
+          advisorUpdate.tempPasswordCreatedAt = firebase.firestore.FieldValue.delete();
+          advisorUpdate.passwordResetCompletedAt = firebase.firestore.FieldValue.delete();
+        }
+        await db.collection('advisors').doc(tempLoginAdvisorId).update(advisorUpdate);
+
+        // 本地快取同步移除已完成的重設申請，無需等待 onSnapshot 才更新畫面。
+        passwordResetRequestsCache = passwordResetRequestsCache.filter(item => item.id !== tempLoginAdvisorId);
+        if (!document.getElementById('admin-screen').classList.contains('hidden')) {
+          renderPasswordResetRequests();
+        }
+        
+        currentAdvisorId = tempLoginAdvisorId;
+        saveLoginSession(currentAdvisorId);
+        tempLoginAdvisorId = null;
+        tempLoginResetRequestId = null;
+        
+        // 設置當前顧問的資料監聽
+        setupAdvisorDataListeners(currentAdvisorId);
+        
+        document.getElementById('change-password-form').reset();
+        document.getElementById('current-advisor-name').textContent = advisor.name;
+        hideAllScreens();
+        document.getElementById('main-screen').classList.remove('hidden');
+        renderAllLists();
+        showToast('密碼設定成功，歡迎使用系統');
+        showLoading(false);
+      } catch (error) {
+        console.error('修改密碼失敗:', error);
+        showToast('修改密碼失敗，請稍後再試');
+        showLoading(false);
+      }
+    }
+
+    async function addAdvisorByAdmin(e) {
+      e.preventDefault();
+      
+      const name = document.getElementById('admin-advisor-name').value.trim();
+      const employeeId = document.getElementById('admin-advisor-employee-id').value.trim();
+      const phone = document.getElementById('admin-advisor-phone').value.trim();
+      const email = document.getElementById('admin-advisor-email').value.trim();
+      
+      if (!name || !employeeId) {
+        showToast('請輸入顧問姓名和員工編號');
+        return;
+      }
+      
+      const existing = advisorsCache.find(a => a.employeeId === employeeId);
+      if (existing) {
+        showToast('此員工編號已存在');
+        return;
+      }
+
+      showLoading(true);
+      
+      try {
+        await db.collection('advisors').add({
+          name: name,
+          employeeId: employeeId,
+          phone: phone,
+          email: email,
+          password: DEFAULT_ADVISOR_PASSWORD,
+          passwordType: 'initial',
+          isFirstLogin: true,
+          createdAt: new Date().toISOString(),
+          updatedAt: new Date().toISOString()
+        });
+        
+        document.getElementById('admin-advisor-form').reset();
+        currentAdvisorPage = 1;
+        showToast('顧問帳號已建立，預設密碼：' + DEFAULT_ADVISOR_PASSWORD);
+        showLoading(false);
+      } catch (error) {
+        console.error('新增顧問失敗:', error);
+        showToast('新增顧問失敗，請稍後再試');
+        showLoading(false);
+      }
+    }
+
+    function editAdvisorByAdmin(advisorId) {
+      const advisor = advisorsCache.find(a => a.id === advisorId);
+      if (!advisor) return;
+      
+      editingAdvisorId = advisorId;
+      document.getElementById('advisor-form-title').textContent = '編輯顧問資料';
+      document.getElementById('advisor-name').value = advisor.name || '';
+      document.getElementById('advisor-phone').value = advisor.phone || '';
+      document.getElementById('advisor-email').value = advisor.email || '';
+      
+      hideAllScreens();
+      document.getElementById('advisor-form-screen').classList.remove('hidden');
+    }
+
+    function editCurrentAdvisor() {
+      const advisor = advisorsCache.find(a => a.id === currentAdvisorId);
+      if (!advisor) return;
+      
+      editingAdvisorId = currentAdvisorId;
+      document.getElementById('advisor-form-title').textContent = '編輯顧問資料';
+      document.getElementById('advisor-name').value = advisor.name || '';
+      document.getElementById('advisor-phone').value = advisor.phone || '';
+      document.getElementById('advisor-email').value = advisor.email || '';
+      
+      hideAllScreens();
+      document.getElementById('advisor-form-screen').classList.remove('hidden');
+    }
+
+    async function saveAdvisor(e) {
+      e.preventDefault();
+      
+      const name = document.getElementById('advisor-name').value.trim();
+      const phone = document.getElementById('advisor-phone').value.trim();
+      const email = document.getElementById('advisor-email').value.trim();
+      
+      if (!name) {
+        showToast('請輸入顧問姓名');
+        return;
+      }
+
+      showLoading(true);
+      
+      try {
+        if (editingAdvisorId) {
+          await db.collection('advisors').doc(editingAdvisorId).update({
+            name: name,
+            phone: phone,
+            email: email,
+            updatedAt: new Date().toISOString()
+          });
+          
+          showToast('顧問資料已更新');
+          
+          const wasCurrentAdvisor = currentAdvisorId === editingAdvisorId;
+          cancelAdvisorForm();
+          
+          if (wasCurrentAdvisor) {
+            document.getElementById('current-advisor-name').textContent = name;
+            hideAllScreens();
+            document.getElementById('main-screen').classList.remove('hidden');
+          } else {
+            hideAllScreens();
+            document.getElementById('admin-screen').classList.remove('hidden');
+            renderAdvisorsList();
+          }
+        }
+        
+        showLoading(false);
+      } catch (error) {
+        console.error('儲存顧問失敗:', error);
+        showToast('儲存顧問失敗，請稍後再試');
+        showLoading(false);
+      }
+    }
+
+    function cancelAdvisorForm() {
+      editingAdvisorId = null;
+      document.getElementById('advisor-form').reset();
+      hideAllScreens();
+      
+      if (currentAdvisorId) {
+        document.getElementById('main-screen').classList.remove('hidden');
+      } else {
+        document.getElementById('admin-screen').classList.remove('hidden');
+      }
+    }
+
+    async function deleteAdvisorByAdmin(advisorId) {
+      const advisor = advisorsCache.find(a => a.id === advisorId);
+      if (!advisor) return;
+      
+      showConfirmDialog(
+        '確定要刪除顧問「' + advisor.name + '」及所有客戶資料嗎？',
+        async () => {
+          showLoading(true);
+          
+          try {
+            const customersSnapshot = await db.collection('customers').where('advisorId', '==', advisorId).get();
+            const policiesSnapshot = await db.collection('policies').where('advisorId', '==', advisorId).get();
+            const remindersSnapshot = await db.collection('reminders').where('advisorId', '==', advisorId).get();
+            const notesSnapshot = await db.collection('notes').where('advisorId', '==', advisorId).get();
+            
+            const batch = db.batch();
+            
+            customersSnapshot.forEach(doc => batch.delete(doc.ref));
+            policiesSnapshot.forEach(doc => batch.delete(doc.ref));
+            remindersSnapshot.forEach(doc => batch.delete(doc.ref));
+            notesSnapshot.forEach(doc => batch.delete(doc.ref));
+            batch.delete(db.collection('advisors').doc(advisorId));
+            
+            await batch.commit();
+
+            // 批次刪除成功後先同步更新前端快取，避免等待 onSnapshot
+            // 或因管理模式監聽器尚未建立而讓已刪除的顧問繼續留在清單內。
+            advisorsCache = advisorsCache.filter(a => a.id !== advisorId);
+            customersCache = customersCache.filter(c => c.advisorId !== advisorId);
+            policiesCache = policiesCache.filter(p => p.advisorId !== advisorId);
+            remindersCache = remindersCache.filter(r => r.advisorId !== advisorId);
+            notesCache = notesCache.filter(n => n.advisorId !== advisorId);
+            passwordResetRequestsCache = passwordResetRequestsCache.filter(r => r.advisorId !== advisorId);
+            filteredAdvisors = filteredAdvisors.filter(a => a.id !== advisorId);
+
+            const remainingAdvisorPages = Math.max(1, Math.ceil(advisorsCache.length / advisorsPerPage));
+            if (currentAdvisorPage > remainingAdvisorPages) {
+              currentAdvisorPage = remainingAdvisorPages;
+            }
+            renderAdvisorsList();
+            
+            showToast('顧問及相關資料已刪除');
+            showLoading(false);
+          } catch (error) {
+            console.error('刪除顧問失敗:', error);
+            showToast('刪除顧問失敗，請稍後再試');
+            showLoading(false);
+          }
+        }
+      );
+    }
+
+    const filterAdvisors = debounce(() => {
+      currentAdvisorPage = 1;
+      renderAdvisorsList();
+    }, 300);
+
+    function changeAdvisorPage(page) {
+      const totalPages = Math.ceil(filteredAdvisors.length / advisorsPerPage);
+      const requestedPage = Number.parseInt(page, 10);
+      if (!Number.isFinite(requestedPage) || requestedPage < 1 || requestedPage > totalPages) return;
+      currentAdvisorPage = requestedPage;
+      renderAdvisorsList();
+    }
+
+    function formatResetDate(value) {
+      const date = new Date(value || '');
+      return Number.isNaN(date.getTime()) ? '—' : date.toLocaleString('zh-HK', { hour12: false });
+    }
+
+    async function copyTextWithFallback(text, targetElement) {
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+        try {
+          await navigator.clipboard.writeText(text);
+          return true;
+        } catch (error) {
+          console.warn('Clipboard API 複製失敗，改用傳統複製方式:', error);
+        }
+      }
+
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.setAttribute('readonly', '');
+      textarea.style.cssText = 'position:fixed;left:-9999px;top:0;opacity:0;pointer-events:none;';
+      document.body.appendChild(textarea);
+      textarea.focus();
+      textarea.select();
+      textarea.setSelectionRange(0, textarea.value.length);
+      let copied = false;
+      try {
+        copied = document.execCommand('copy');
+      } catch (error) {
+        console.warn('傳統複製方式失敗:', error);
+      }
+      textarea.remove();
+
+      if (!copied && targetElement) {
+        const selection = window.getSelection();
+        const range = document.createRange();
+        range.selectNodeContents(targetElement);
+        selection.removeAllRanges();
+        selection.addRange(range);
+      }
+      return copied;
+    }
+
+    function showTemporaryPasswordDialog(advisor, temporaryPassword, expiresAt) {
+      const backdrop = document.createElement('div');
+      backdrop.className = 'confirm-backdrop';
+      const dialog = document.createElement('div');
+      dialog.className = 'confirm-dialog';
+      dialog.style.zIndex = '10001';
+      const title = document.createElement('div');
+      title.style.cssText = 'font-size:16px;font-weight:700;margin-bottom:12px;color:#1e293b;';
+      title.textContent = '臨時密碼已產生';
+      const message = document.createElement('div');
+      message.style.cssText = 'font-size:14px;color:#6b7280;margin-bottom:12px;';
+      message.textContent = '請只透過安全方式將此密碼告知 ' + (advisor.name || advisor.employeeId) + '。關閉後系統不會再次顯示密碼。';
+      const password = document.createElement('div');
+      password.style.cssText = 'font-size:20px;font-weight:700;letter-spacing:2px;text-align:center;padding:14px;background:#f1f5f9;border-radius:8px;color:#0f172a;user-select:text;-webkit-user-select:text;word-break:break-all;';
+      password.textContent = temporaryPassword;
+      const expiry = document.createElement('div');
+      expiry.style.cssText = 'font-size:12px;color:#b45309;margin:10px 0 16px;text-align:center;';
+      expiry.textContent = '有效至：' + formatResetDate(expiresAt) + '；首次登入後立即失效';
+      const buttons = document.createElement('div');
+      buttons.style.cssText = 'display:grid;grid-template-columns:1fr 1fr;gap:8px;';
+      const copyButton = document.createElement('button');
+      copyButton.type = 'button';
+      copyButton.className = 'btn-secondary';
+      copyButton.textContent = '複製密碼';
+      copyButton.onclick = async () => {
+        const copied = await copyTextWithFallback(temporaryPassword, password);
+        if (copied) {
+          showToast('臨時密碼已複製');
+        } else {
+          showToast('已選取密碼，請按住密碼後選擇複製');
+        }
+      };
+      const closeButton = document.createElement('button');
+      closeButton.type = 'button';
+      closeButton.className = 'btn-primary';
+      closeButton.textContent = '已記下，關閉';
+      const close = () => { backdrop.remove(); dialog.remove(); };
+      closeButton.onclick = close;
+      backdrop.onclick = close;
+      buttons.appendChild(copyButton);
+      buttons.appendChild(closeButton);
+      dialog.append(title, message, password, expiry, buttons);
+      document.body.append(backdrop, dialog);
+    }
+
+    async function approvePasswordReset(requestId) {
+      if (!db || !requestId) return;
+      showLoading(true);
+      try {
+        const advisorRef = db.collection('advisors').doc(requestId);
+        const advisorSnapshot = await advisorRef.get();
+        if (!advisorSnapshot.exists) {
+          showToast('找不到對應的顧問帳號');
+          return;
+        }
+        const advisor = { id: advisorSnapshot.id, ...advisorSnapshot.data() };
+        if (advisor.passwordResetStatus !== 'pending') {
+          showToast('此申請已被處理或不存在');
+          return;
+        }
+        const temporaryPassword = generateTemporaryPassword();
+        const createdAt = new Date();
+        const expiresAt = new Date(createdAt.getTime() + TEMP_PASSWORD_VALIDITY_MS).toISOString();
+        await advisorSnapshot.ref.update({
+          password: temporaryPassword,
+          passwordType: 'temporary',
+          isFirstLogin: true,
+          passwordResetRequestId: requestId,
+          tempPasswordExpiresAt: expiresAt,
+          passwordResetStatus: 'approved',
+          passwordResetApprovedAt: createdAt.toISOString(),
+          tempPasswordCreatedAt: createdAt.toISOString(),
+          updatedAt: createdAt.toISOString()
+        });
+        const cachedIndex = advisorsCache.findIndex(item => item.id === advisor.id);
+        const updatedAdvisor = { ...advisor, password: temporaryPassword, passwordType: 'temporary', isFirstLogin: true, passwordResetRequestId: requestId, tempPasswordExpiresAt: expiresAt, passwordResetStatus: 'approved', passwordResetApprovedAt: createdAt.toISOString(), tempPasswordCreatedAt: createdAt.toISOString() };
+        if (cachedIndex >= 0) advisorsCache[cachedIndex] = updatedAdvisor;
+        passwordResetRequestsCache = advisorsCache.filter(item => item.passwordResetStatus).map(item => ({
+          id: item.id, advisorId: item.id, advisorName: item.name || '', employeeId: item.employeeId || '',
+          status: item.passwordResetStatus, requestedAt: item.passwordResetRequestedAt, tempPasswordExpiresAt: item.tempPasswordExpiresAt
+        }));
+        renderPasswordResetRequests();
+        showTemporaryPasswordDialog(advisor, temporaryPassword, expiresAt);
+      } catch (error) {
+        console.error('批准重設密碼申請失敗:', error);
+        showToast('批准申請失敗，請稍後再試');
+      } finally {
+        showLoading(false);
+      }
+    }
+
+    function renderPasswordResetRequests() {
+      const listEl = document.getElementById('password-reset-requests-list');
+      if (!listEl) return;
+      const requests = [...passwordResetRequestsCache].sort((a, b) => String(b.requestedAt || '').localeCompare(String(a.requestedAt || '')));
+      if (requests.length === 0) {
+        listEl.innerHTML = '<div class="empty-state">目前沒有重設密碼申請</div>';
+        return;
+      }
+      listEl.innerHTML = '';
+      requests.forEach(request => {
+        const item = document.createElement('div');
+        item.style.cssText = 'padding:12px;border:2px solid #e5e7eb;border-radius:8px;margin-bottom:8px;background:#fff;';
+        const title = document.createElement('div');
+        title.style.cssText = 'font-weight:700;color:#1f2937;margin-bottom:4px;';
+        title.textContent = (request.advisorName || '顧問') + '（' + (request.employeeId || '') + '）';
+        const details = document.createElement('div');
+        details.style.cssText = 'font-size:12px;color:#6b7280;margin-bottom:8px;';
+        details.textContent = '申請時間：' + formatResetDate(request.requestedAt);
+        const status = document.createElement('div');
+        status.style.cssText = 'font-size:13px;font-weight:600;margin-bottom:8px;';
+        if (request.status === 'pending') {
+          status.style.color = '#b45309';
+          status.textContent = '等待管理員確認';
+          const approveButton = document.createElement('button');
+          approveButton.type = 'button';
+          approveButton.className = 'btn-primary btn-small';
+          approveButton.textContent = '確認並產生臨時密碼';
+          approveButton.onclick = () => approvePasswordReset(request.id);
+          item.append(title, details, status, approveButton);
+        } else if (request.status === 'approved') {
+          const expired = !request.tempPasswordExpiresAt || Date.parse(request.tempPasswordExpiresAt) <= Date.now();
+          status.style.color = expired ? '#b91c1c' : '#047857';
+          status.textContent = expired ? '臨時密碼已過期，等待重新申請' : '已批准，臨時密碼有效至：' + formatResetDate(request.tempPasswordExpiresAt);
+          item.append(title, details, status);
+        } else {
+          status.style.color = '#475569';
+          status.textContent = request.status === 'completed' ? '顧問已完成新密碼設定' : '申請已處理';
+          item.append(title, details, status);
+        }
+        listEl.appendChild(item);
+      });
+    }
+
+    function renderAdvisorsList() {
+      const searchTerm = document.getElementById('advisor-search').value.trim().toLowerCase();
+      
+      let advisors = [...advisorsCache];
+      
+      if (searchTerm) {
+        advisors = advisors.filter(a => 
+          a.name.toLowerCase().includes(searchTerm) || 
+          a.employeeId.toLowerCase().includes(searchTerm)
+        );
+      }
+      
+      filteredAdvisors = advisors;
+      
+      const listEl = document.getElementById('advisors-list');
+      
+      if (advisors.length === 0) {
+        listEl.innerHTML = '<div class="empty-state">' + (searchTerm ? '沒有符合的搜尋結果' : '尚未新增顧問帳號') + '</div>';
+        document.getElementById('advisors-pagination').innerHTML = '';
+        return;
+      }
+      
+      const totalPages = Math.ceil(advisors.length / advisorsPerPage);
+      if (currentAdvisorPage > totalPages) currentAdvisorPage = 1;
+      
+      const startIndex = (currentAdvisorPage - 1) * advisorsPerPage;
+      const endIndex = startIndex + advisorsPerPage;
+      const pageAdvisors = advisors.slice(startIndex, endIndex);
+      
+      listEl.innerHTML = '';
+      pageAdvisors.forEach(advisor => {
+        const div = document.createElement('div');
+        div.className = 'customer-item';
+        div.style.cursor = 'default';
+        
+        const infoDiv = document.createElement('div');
+        infoDiv.innerHTML = 
+          '<div class="customer-name">' + escapeHtml(advisor.name) + '</div>' +
+          '<div class="customer-info">' +
+          '<div>員工編號: ' + escapeHtml(advisor.employeeId) + '</div>' +
+          (advisor.phone ? '<div>聯絡電話: ' + escapeHtml(advisor.phone) + '</div>' : '') +
+          (advisor.email ? '<div>電子郵件: ' + escapeHtml(advisor.email) + '</div>' : '') +
+          '</div>';
+        
+        const btnGroup = document.createElement('div');
+        btnGroup.className = 'btn-group mt-2';
+        
+        const editBtn = document.createElement('button');
+        editBtn.type = 'button';
+        editBtn.className = 'btn-secondary';
+        editBtn.textContent = '編輯';
+        editBtn.addEventListener('click', () => editAdvisorByAdmin(advisor.id));
+        
+        const deleteBtn = document.createElement('button');
+        deleteBtn.type = 'button';
+        deleteBtn.className = 'btn-danger';
+        deleteBtn.textContent = '刪除';
+        deleteBtn.addEventListener('click', () => deleteAdvisorByAdmin(advisor.id));
+        
+        btnGroup.appendChild(editBtn);
+        btnGroup.appendChild(deleteBtn);
+        
+        div.appendChild(infoDiv);
+        div.appendChild(btnGroup);
+        listEl.appendChild(div);
+      });
+      
+      const paginationEl = document.getElementById('advisors-pagination');
+      if (totalPages > 1) {
+        paginationEl.innerHTML = 
+          '<button type="button" class="advisor-page-button" data-page="' + (currentAdvisorPage - 1) + '"' + (currentAdvisorPage === 1 ? ' disabled' : '') + ' aria-label="上一頁顧問">上一頁</button>' +
+          '<span style="color: #374151; font-weight: 600;">第 ' + currentAdvisorPage + ' / ' + totalPages + ' 頁</span>' +
+          '<button type="button" class="advisor-page-button" data-page="' + (currentAdvisorPage + 1) + '"' + (currentAdvisorPage === totalPages ? ' disabled' : '') + ' aria-label="下一頁顧問">下一頁</button>';
+
+        paginationEl.querySelectorAll('.advisor-page-button').forEach(button => {
+          const activatePaginationButton = event => {
+            if (button.disabled) return;
+            const now = Date.now();
+            const suppressClickUntil = Number(paginationEl.dataset.suppressClickUntil || 0);
+            if (event.type === 'click' && now < suppressClickUntil) return;
+            if (event.type === 'pointerup') {
+              paginationEl.dataset.suppressClickUntil = String(now + 500);
+            }
+            event.preventDefault();
+            event.stopPropagation();
+            changeAdvisorPage(button.dataset.page);
+          };
+          button.addEventListener('pointerup', activatePaginationButton, { passive: false });
+          button.addEventListener('click', activatePaginationButton);
+        });
+      } else {
+        paginationEl.innerHTML = '';
+      }
+    }
+
+    function logout() {
+      clearLoginSession();
+      // 清除當前顧問的 4 個資料監聽器，保留顧問列表監聽器。
+      const advisorListUnsubscribe = unsubscribeFunctions[0];
+      unsubscribeFunctions.slice(1).forEach(unsubscribe => unsubscribe());
+      unsubscribeFunctions = advisorListUnsubscribe ? [advisorListUnsubscribe] : [];
+      
+      currentAdvisorId = null;
+      selectedCustomerId = null;
+      currentPage = 1;
+      
+      // 清除快取資料
+      customersCache = [];
+      policiesCache = [];
+      remindersCache = [];
+      notesCache = [];
+      
+      document.getElementById('customer-search').value = '';
+      hideAllScreens();
+      document.getElementById('login-screen').classList.remove('hidden');
+      
+      showToast('已登出');
+    }
+
+    async function saveCustomer(e) {
+      e.preventDefault();
+      
+      if (!currentAdvisorId) {
+        showToast('請先登錄');
+        return;
+      }
+      
+      const name = document.getElementById('customer-name').value.trim();
+      const birthdate = document.getElementById('customer-birthdate').value;
+      const phone = document.getElementById('customer-phone').value.trim();
+      
+      if (!name) {
+        showToast('請輸入客戶姓名');
+        return;
+      }
+
+      showLoading(true);
+      
+      try {
+        await db.collection('customers').add({
+          advisorId: currentAdvisorId,
+          name: name,
+          birthdate: birthdate,
+          phone: phone,
+          createdAt: new Date().toISOString(),
+          updatedAt: new Date().toISOString()
+        });
+        
+        document.getElementById('customer-form').reset();
+        currentPage = 1;
+        document.getElementById('customer-search').value = '';
+        showToast('客戶已新增');
+        showLoading(false);
+      } catch (error) {
+        console.error('新增客戶失敗:', error);
+        showToast('新增客戶失敗，請稍後再試');
+        showLoading(false);
+      }
+    }
+
+    function showEditCustomer() {
+      if (!selectedCustomerId) return;
+      
+      const customer = customersCache.find(c => c.id === selectedCustomerId);
+      if (!customer) return;
+      
+      document.getElementById('edit-customer-name').value = customer.name || '';
+      document.getElementById('edit-customer-birthdate').value = customer.birthdate || '';
+      document.getElementById('edit-customer-phone').value = customer.phone || '';
+      
+      document.getElementById('edit-customer-modal').classList.remove('hidden');
+    }
+
+    function closeEditCustomer() {
+      document.getElementById('edit-customer-modal').classList.add('hidden');
+      document.getElementById('edit-customer-form').reset();
+    }
+
+    async function updateCustomer(e) {
+      e.preventDefault();
+      
+      if (!selectedCustomerId) return;
+      
+      showLoading(true);
+      
+      try {
+        await db.collection('customers').doc(selectedCustomerId).update({
+          name: document.getElementById('edit-customer-name').value.trim(),
+          birthdate: document.getElementById('edit-customer-birthdate').value,
+          phone: document.getElementById('edit-customer-phone').value.trim(),
+          updatedAt: new Date().toISOString()
+        });
+        
+        closeEditCustomer();
+        
+        const customer = customersCache.find(c => c.id === selectedCustomerId);
+        if (customer) {
+          updateCustomerModalInfo(customer);
+        }
+        
+        showToast('客戶資料已更新');
+        showLoading(false);
+      } catch (error) {
+        console.error('更新客戶失敗:', error);
+        showToast('更新客戶失敗，請稍後再試');
+        showLoading(false);
+      }
+    }
+
+    async function deleteCurrentCustomer() {
+      if (!selectedCustomerId) return;
+      
+      const customerIdToDelete = selectedCustomerId;
+      const customer = customersCache.find(c => c.id === customerIdToDelete);
+      if (!customer) return;
+      
+      showConfirmDialog(
+        '確定要刪除客戶「' + customer.name + '」及所有相關資料嗎？',
+        async () => {
+          showLoading(true);
+          
+          try {
+            const policiesToDelete = policiesCache.filter(p => p.customerId === customerIdToDelete);
+            const remindersToDelete = remindersCache.filter(r => r.customerId === customerIdToDelete);
+            const notesToDelete = notesCache.filter(n => n.customerId === customerIdToDelete);
+            
+            const batch = db.batch();
+            
+            policiesToDelete.forEach(p => {
+              batch.delete(db.collection('policies').doc(p.id));
+            });
+            
+            remindersToDelete.forEach(r => {
+              batch.delete(db.collection('reminders').doc(r.id));
+            });
+            
+            notesToDelete.forEach(n => {
+              batch.delete(db.collection('notes').doc(n.id));
+            });
+            
+            batch.delete(db.collection('customers').doc(customerIdToDelete));
+
+            await batch.commit();
+
+            // 批次刪除成功後立即同步快取，避免等待 Firebase onSnapshot 造成
+            // 客戶或其相關資料暫時繼續出現在主介面及客戶明細中。
+            customersCache = customersCache.filter(c => c.id !== customerIdToDelete);
+            policiesCache = policiesCache.filter(p => p.customerId !== customerIdToDelete);
+            remindersCache = remindersCache.filter(r => r.customerId !== customerIdToDelete);
+            notesCache = notesCache.filter(n => n.customerId !== customerIdToDelete);
+            filteredCustomers = filteredCustomers.filter(c => c.id !== customerIdToDelete);
+
+            closeCustomerModal();
+            selectedCustomerId = null;
+            renderAllLists();
+            showToast('客戶及相關資料已刪除');
+            showLoading(false);
+          } catch (error) {
+            console.error('刪除客戶失敗:', error);
+            showToast('刪除客戶失敗，請稍後再試');
+            showLoading(false);
+          }
+        }
+      );
+    }
+
+    function updatePolicyNumberLabel() {
+      const policyType = document.getElementById('policy-type').value;
+      const label = document.getElementById('policy-number-label');
+      const input = document.getElementById('policy-number');
+      
+      if (policyType === '強積金') {
+        label.textContent = '帳戶號碼';
+        input.placeholder = '請輸入帳戶號碼';
+      } else {
+        label.textContent = '保單號碼';
+        input.placeholder = '請輸入保單號碼';
+      }
+    }
+
+    function toggleCustomInsurance() {
+      const value = document.getElementById('insurance-company').value;
+      document.getElementById('custom-insurance-container').classList.toggle('hidden', value !== '其他');
+    }
+
+    function toggleCustomType() {
+      const value = document.getElementById('policy-type').value;
+      document.getElementById('custom-type-container').classList.toggle('hidden', value !== '其他');
+      updatePolicyNumberLabel();
+    }
+
+    function toggleCustomPlan() {
+      const value = document.getElementById('plan-name').value;
+      document.getElementById('custom-plan-container').classList.toggle('hidden', value !== '其他');
+    }
+
+    function toggleCustomCurrency() {
+      const value = document.getElementById('currency').value;
+      document.getElementById('custom-currency-container').classList.toggle('hidden', value !== '其他');
+    }
+
+    function toggleCustomPaymentTerm() {
+      const value = document.getElementById('payment-term').value;
+      document.getElementById('custom-payment-term-container').classList.toggle('hidden', value !== '其他');
+    }
+
+    function resetPolicyForm() {
+      document.getElementById('policy-form').reset();
+      document.getElementById('custom-insurance-container').classList.add('hidden');
+      document.getElementById('custom-type-container').classList.add('hidden');
+      document.getElementById('custom-plan-container').classList.add('hidden');
+      document.getElementById('custom-currency-container').classList.add('hidden');
+      document.getElementById('custom-payment-term-container').classList.add('hidden');
+      document.getElementById('submit-policy-btn').textContent = '新增保單';
+      document.getElementById('submit-policy-btn').className = 'btn-orange';
+      editingPolicyId = null;
+    }
+
+    function editPolicy(policyId) {
+      const policy = policiesCache.find(p => p.id === policyId);
+      if (!policy) return;
+      
+      editingPolicyId = policyId;
+      
+      document.getElementById('policy-number').value = policy.policyNumber || '';
+      
+      const insuranceOptions = ['友邦 AIA', '安盛 AXA', '藍十字 Blue Cross', '中銀人壽 BOC Life', '保泰 Bowtie', '保柏 Bupa', '中國人壽 China Life', '周大福人壽 CTF Life', '安達人壽 Chubb', '信諾 Cigna', '富邦人壽 Fubon', '富衛人壽 FWD', '忠意人壽 Generali', '恒生保險 Hang Seng Insurance', '恒安標準人壽 Heng An Standard Life', '香港人壽 Hong Kong Life', '滙豐保險 HSBC Life', '宏利 Manulife', '保誠 Prudential', '永明 Sun Life', '立橋人壽 Well Link', '萬通 YF Life', '蘇黎世 Zurich'];
+      if (policy.insuranceCompany && !insuranceOptions.includes(policy.insuranceCompany)) {
+        document.getElementById('insurance-company').value = '其他';
+        document.getElementById('custom-insurance').value = policy.insuranceCompany;
+        document.getElementById('custom-insurance-container').classList.remove('hidden');
+      } else {
+        document.getElementById('insurance-company').value = policy.insuranceCompany || '';
+      }
+      
+      const typeOptions = ['人壽', '危疾', '醫療', '意外', '儲蓄', '投資', '年金', '強積金'];
+      if (policy.policyType && !typeOptions.includes(policy.policyType)) {
+        document.getElementById('policy-type').value = '其他';
+        document.getElementById('custom-type').value = policy.policyType;
+        document.getElementById('custom-type-container').classList.remove('hidden');
+      } else {
+        document.getElementById('policy-type').value = policy.policyType || '';
+      }
+      updatePolicyNumberLabel();
+      
+      const planOptions = ['裕悅綻保障投資相連計劃', '薪火傳承環球終身保險計劃', '鑄富世代環球終身保險計劃', '摯護動意外保險計劃', '家傳戶曉終身保險計劃', '摯守護危疾保險計劃', '月悅出息終身享保險計劃', '寰御安心環球終身保險計劃', '百年傳承終身保險計劃 II', '安年保定期人壽保險計劃', '薈富萬用人壽保險計劃', '自選無憂壽險計劃', '精選目標五年保險計劃', '危疾188終身保險計劃', '中銀亞洲醫療保障計劃', '中銀環球醫療保障計劃', '非凡人生特級終身壽險計劃', '守躍保險計劃', '非凡守護危疾保險計劃', '非凡即享年金保險計劃', '目標三年保險計劃', '中銀人壽延期年金計劃 (固定年期)', '中銀人壽延期年金計劃 (終身)', '中銀人壽標準自願醫保', '守護伴您保險計劃', '保柏非凡自願醫保計劃', '守護未來終身保險計劃', '盛世傳承萬用保險計劃 II', '綻放人生收益保險計劃 (簡易版)', '非凡守護靈活自願醫保', '薪粹傳承環球終身保險計劃'];
+      if (policy.planName && !planOptions.includes(policy.planName)) {
+        document.getElementById('plan-name').value = '其他';
+        document.getElementById('custom-plan').value = policy.planName;
+        document.getElementById('custom-plan-container').classList.remove('hidden');
+      } else {
+        document.getElementById('plan-name').value = policy.planName || '';
+      }
+      
+      document.getElementById('insured-name').value = policy.insuredName || '';
+      document.getElementById('beneficiary').value = policy.beneficiary || '';
+      document.getElementById('start-date').value = policy.startDate || '';
+      
+      const currencyOptions = ['港元', '美元', '人民幣'];
+      if (policy.currency && !currencyOptions.includes(policy.currency)) {
+        document.getElementById('currency').value = '其他';
+        document.getElementById('custom-currency').value = policy.currency;
+        document.getElementById('custom-currency-container').classList.remove('hidden');
+      } else {
+        document.getElementById('currency').value = policy.currency || '';
+      }
+      
+      document.getElementById('coverage-amount').value = policy.coverageAmount || '';
+      document.getElementById('premium').value = policy.premium || '';
+      
+      const paymentTermOptions = ['躉繳', '2年', '3年', '5年', '10年', '15年', '20年', '25年', '終身'];
+      if (policy.paymentTerm && !paymentTermOptions.includes(policy.paymentTerm)) {
+        document.getElementById('payment-term').value = '其他';
+        document.getElementById('custom-payment-term').value = policy.paymentTerm;
+        document.getElementById('custom-payment-term-container').classList.remove('hidden');
+      } else {
+        document.getElementById('payment-term').value = policy.paymentTerm || '';
+      }
+      
+      document.getElementById('payment-frequency').value = policy.paymentFrequency || '';
+      
+      document.getElementById('submit-policy-btn').textContent = '儲存修改';
+      document.getElementById('submit-policy-btn').className = 'btn-orange';
+      
+      const policyForm = document.getElementById('policy-form');
+      let buttonContainer = document.getElementById('policy-form-buttons');
+      
+      if (!buttonContainer) {
+        buttonContainer = document.createElement('div');
+        buttonContainer.id = 'policy-form-buttons';
+        buttonContainer.className = 'btn-group';
+        buttonContainer.style.marginTop = '12px';
+        
+        const submitBtn = document.getElementById('submit-policy-btn');
+        submitBtn.parentNode.removeChild(submitBtn);
+        
+        buttonContainer.appendChild(submitBtn);
+        policyForm.appendChild(buttonContainer);
+      }
+      
+      const cancelBtn = document.getElementById('cancel-edit-policy-btn');
+      if (!cancelBtn) {
+        const newCancelBtn = document.createElement('button');
+        newCancelBtn.type = 'button';
+        newCancelBtn.id = 'cancel-edit-policy-btn';
+        newCancelBtn.className = 'btn-secondary';
+        newCancelBtn.textContent = '取消';
+        newCancelBtn.addEventListener('click', cancelEditPolicy);
+        buttonContainer.appendChild(newCancelBtn);
+      }
+      
+      setTimeout(() => {
+        const policyDataCard = document.querySelector('#customer-modal .card:nth-child(2)');
+        if (policyDataCard) {
+          policyDataCard.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }, 100);
+    }
+
+    function cancelEditPolicy() {
+      const buttonContainer = document.getElementById('policy-form-buttons');
+      const submitBtn = document.getElementById('submit-policy-btn');
+      const cancelBtn = document.getElementById('cancel-edit-policy-btn');
+      const policyForm = document.getElementById('policy-form');
+      
+      if (buttonContainer && submitBtn && policyForm) {
+        buttonContainer.parentNode.removeChild(buttonContainer);
+        policyForm.appendChild(submitBtn);
+      }
+      
+      if (cancelBtn && cancelBtn.parentNode) {
+        cancelBtn.parentNode.removeChild(cancelBtn);
+      }
+      
+      resetPolicyForm();
+    }
+
+    async function savePolicy(e) {
+      e.preventDefault();
+      
+      if (!selectedCustomerId || !currentAdvisorId) {
+        showToast('請先選擇客戶');
+        return;
+      }
+      
+      let insuranceCompany = document.getElementById('insurance-company').value;
+      if (insuranceCompany === '其他') {
+        insuranceCompany = document.getElementById('custom-insurance').value.trim();
+      }
+      
+      let policyType = document.getElementById('policy-type').value;
+      if (policyType === '其他') {
+        policyType = document.getElementById('custom-type').value.trim();
+      }
+
+      let planName = document.getElementById('plan-name').value;
+      if (planName === '其他') {
+        planName = document.getElementById('custom-plan').value.trim();
+      }
+
+      let currency = document.getElementById('currency').value;
+      if (currency === '其他') {
+        currency = document.getElementById('custom-currency').value.trim();
+      }
+
+      let paymentTerm = document.getElementById('payment-term').value;
+      if (paymentTerm === '其他') {
+        paymentTerm = document.getElementById('custom-payment-term').value.trim();
+      }
+
+      showLoading(true);
+      
+      try {
+        if (editingPolicyId) {
+          await db.collection('policies').doc(editingPolicyId).update({
+            policyNumber: document.getElementById('policy-number').value.trim(),
+            insuranceCompany: insuranceCompany,
+            policyType: policyType,
+            planName: planName,
+            insuredName: document.getElementById('insured-name').value.trim(),
+            beneficiary: document.getElementById('beneficiary').value.trim(),
+            startDate: document.getElementById('start-date').value,
+            coverageAmount: document.getElementById('coverage-amount').value,
+            premium: document.getElementById('premium').value,
+            currency: currency,
+            paymentTerm: paymentTerm,
+            paymentFrequency: document.getElementById('payment-frequency').value,
+            updatedAt: new Date().toISOString()
+          });
+          
+          showToast('保單已更新');
+          cancelEditPolicy();
+        } else {
+          await db.collection('policies').add({
+            customerId: selectedCustomerId,
+            advisorId: currentAdvisorId,
+            policyNumber: document.getElementById('policy-number').value.trim(),
+            insuranceCompany: insuranceCompany,
+            policyType: policyType,
+            planName: planName,
+            insuredName: document.getElementById('insured-name').value.trim(),
+            beneficiary: document.getElementById('beneficiary').value.trim(),
+            startDate: document.getElementById('start-date').value,
+            coverageAmount: document.getElementById('coverage-amount').value,
+            premium: document.getElementById('premium').value,
+            currency: currency,
+            paymentTerm: paymentTerm,
+            paymentFrequency: document.getElementById('payment-frequency').value,
+            createdAt: new Date().toISOString(),
+            updatedAt: new Date().toISOString()
+          });
+          
+          showToast('保單已新增');
+          resetPolicyForm();
+        }
+        
+        showLoading(false);
+      } catch (error) {
+        console.error('儲存保單失敗:', error);
+        showToast('儲存保單失敗，請稍後再試');
+        showLoading(false);
+      }
+    }
+
+    async function deletePolicy(policyId) {
+      showConfirmDialog(
+        '確定要刪除此保單嗎？',
+        async () => {
+          showLoading(true);
+          
+          try {
+            await db.collection('policies').doc(policyId).delete();
+            policiesCache = policiesCache.filter(p => p.id !== policyId);
+            selectedPolicies = selectedPolicies.filter(id => id !== policyId);
+            renderModalPolicies();
+            showToast('保單已刪除');
+            showLoading(false);
+          } catch (error) {
+            console.error('刪除保單失敗:', error);
+            showToast('刪除保單失敗，請稍後再試');
+            showLoading(false);
+          }
+        }
+      );
+    }
+
+    function toggleSelectMode() {
+      isSelectMode = !isSelectMode;
+      if (!isSelectMode) {
+        selectedPolicies = [];
+      }
+      renderModalPolicies();
+    }
+
+    function togglePolicySelection(policyId) {
+      if (!isSelectMode) return;
+      
+      const index = selectedPolicies.indexOf(policyId);
+      if (index > -1) {
+        selectedPolicies.splice(index, 1);
+      } else {
+        selectedPolicies.push(policyId);
+      }
+      renderModalPolicies();
+    }
+
+    function selectAllPolicies() {
+      const policies = policiesCache.filter(p => p.customerId === selectedCustomerId && p.advisorId === currentAdvisorId);
+      selectedPolicies = policies.map(p => p.id);
+      renderModalPolicies();
+    }
+
+    function clearSelectedPolicies() {
+      selectedPolicies = [];
+      renderModalPolicies();
+    }
+
+    function getReportPolicyFields(policy) {
+      const fields = [];
+      if (policy.policyNumber) fields.push((policy.policyType === '強積金' ? '帳戶號碼：' : '保單號碼：') + policy.policyNumber);
+      if (policy.insuranceCompany) fields.push('保險公司：' + policy.insuranceCompany);
+      if (policy.policyType) fields.push('保單類型：' + policy.policyType);
+      if (policy.planName) fields.push('計劃名稱：' + policy.planName);
+      if (policy.insuredName) fields.push('受保人：' + policy.insuredName);
+      if (policy.beneficiary) fields.push('受益人：' + policy.beneficiary);
+      if (policy.startDate) fields.push('保單日期：' + policy.startDate);
+      if (policy.currency) fields.push('保單貨幣：' + policy.currency);
+      if (policy.coverageAmount && parseFloat(policy.coverageAmount) > 0) fields.push('保障金額：' + (policy.currency || '') + ' $' + parseFloat(policy.coverageAmount).toLocaleString('zh-TW'));
+      if (policy.premium && parseFloat(policy.premium) > 0) fields.push('每期保費：' + (policy.currency || '') + ' $' + parseFloat(policy.premium).toLocaleString('zh-TW'));
+      if (policy.paymentTerm) fields.push('供款年期：' + policy.paymentTerm);
+      if (policy.paymentFrequency) fields.push('繳費方式：' + policy.paymentFrequency);
+      return fields;
+    }
+
+    function downloadReport() {
+      if (!selectedCustomerId || !currentAdvisorId) return;
+      const customer = customersCache.find(c => c.id === selectedCustomerId);
+      const advisor = advisorsCache.find(a => a.id === currentAdvisorId);
+      if (!customer || !advisor) return;
+
+      const policiesToInclude = selectedPolicies.length > 0
+        ? policiesCache.filter(p => selectedPolicies.includes(p.id))
+        : policiesCache.filter(p => p.customerId === selectedCustomerId && p.advisorId === currentAdvisorId);
+      if (policiesToInclude.length === 0) {
+        showToast('沒有保單可供下載');
+        return;
+      }
+
+      showLoading(true);
+      setTimeout(() => {
+        try {
+          // 以 3 倍像素密度輸出：保留原本 800×1120 的版面尺寸，
+          // 實際圖片提升至約 2400×3360，手機放大及下載後文字會更清晰。
+          // 不使用 4 倍，避免多頁 PNG 在手機上佔用過多記憶體。
+          const scale = 3;
+          const width = 800;
+          const pageHeight = 1120;
+          const fontFamily = 'Arial, "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif';
+          const now = new Date();
+          const hkTime = new Date(now.toLocaleString('en-US', { timeZone: 'Asia/Hong_Kong' }));
+          const reportDate = hkTime.getFullYear() + '年' + (hkTime.getMonth() + 1) + '月' + hkTime.getDate() + '日';
+
+          // 固定顯示九種保單分類，即使數量為 0 也要保留項目。
+          // 未列入標準分類的類型統一歸入「其他」。
+          const standardCategories = ['人壽', '危疾', '醫療', '意外', '儲蓄', '投資', '年金', '強積金', '其他'];
+          const categoryCounts = {
+            '人壽': 0, '危疾': 0, '醫療': 0, '意外': 0, '儲蓄': 0,
+            '投資': 0, '年金': 0, '強積金': 0, '其他': 0
+          };
+          policiesToInclude.forEach(policy => {
+            const category = standardCategories.includes(policy.policyType) ? policy.policyType : '其他';
+            categoryCounts[category] = (categoryCounts[category] || 0) + 1;
+          });
+          const categoryEntries = standardCategories.map(category => [category, categoryCounts[category]]);
+
+          // 每份保單改為緊湊雙欄卡片；每欄可放多個字段，減少整份報告的頁數。
+          const policyBlocks = policiesToInclude.map((policy, index) => {
+            const fields = getReportPolicyFields(policy);
+            return {
+              policy,
+              index,
+              fields
+            };
+          });
+          // 首頁固定最多 4 份，第二頁起每頁固定最多 6 份。
+          // 每頁的卡片統一採用該頁最高卡片高度，避免最後一行因單數而被拉長。
+          const pages = [];
+          const pageSizes = [4];
+          let remaining = Math.max(0, policyBlocks.length - 4);
+          while (remaining > 0) {
+            pageSizes.push(Math.min(6, remaining));
+            remaining -= 6;
+          }
+          let policyOffset = 0;
+          pageSizes.forEach((pageSize, pageIndex) => {
+            const pageBlocks = policyBlocks.slice(policyOffset, policyOffset + pageSize);
+            // 後續頁面沒有客戶摘要卡，可使用稍寬鬆的 19px 行距。
+            const fieldLineHeight = pageIndex === 0 ? 18 : 19;
+            const cardHeight = Math.max(...pageBlocks.map(block => Math.max(190, 42 + (block.fields.length * fieldLineHeight) + 12)));
+            const pageRows = [];
+            for (let i = 0; i < pageBlocks.length; i += 2) {
+              pageRows.push({ blocks: pageBlocks.slice(i, i + 2), height: cardHeight });
+            }
+            pages.push(pageRows);
+            policyOffset += pageSize;
+          });
+
+          const images = pages.map((pageRows, pageIndex) => {
+            const canvas = document.createElement('canvas');
+            canvas.width = width * scale;
+            canvas.height = pageHeight * scale;
+            const ctx = canvas.getContext('2d', { alpha: false });
+            if (!ctx) throw new Error('無法建立繪圖環境');
+            // 統一清理字段內容，並以實際 canvas 寬度截斷，避免文字越界或出現意外換行。
+            const truncateText = (text, maxWidth) => {
+              let value = String(text ?? '').replace(/[\r\n\t]+/g, ' ').replace(/\s{2,}/g, ' ').trim();
+              if (!value || ctx.measureText(value).width <= maxWidth) return value;
+              const ellipsis = '…';
+              while (value.length > 1 && ctx.measureText(value + ellipsis).width > maxWidth) {
+                value = value.slice(0, -1);
+              }
+              return value + ellipsis;
+            };
+            ctx.scale(scale, scale);
+            ctx.fillStyle = '#f8fafc';
+            ctx.fillRect(0, 0, width, pageHeight);
+            ctx.fillStyle = '#2563eb';
+            ctx.fillRect(0, 0, width, 128);
+            ctx.fillStyle = '#fff';
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.font = 'bold 34px ' + fontFamily;
+            ctx.fillText('客戶保單報告', width / 2, 50);
+            ctx.font = '16px ' + fontFamily;
+            ctx.fillStyle = '#dbeafe';
+            ctx.fillText('製作日期：' + reportDate + (pages.length > 1 ? '　｜　第 ' + (pageIndex + 1) + ' / ' + pages.length + ' 頁' : ''), width / 2, 94);
+
+            let y;
+            if (pageIndex === 0) {
+              const summaryY = 160;
+              const summaryHeight = 240;
+              ctx.fillStyle = '#fff';
+              ctx.fillRect(40, summaryY, 720, summaryHeight);
+              ctx.strokeStyle = '#cbd5e1';
+              ctx.lineWidth = 2;
+              ctx.strokeRect(40, summaryY, 720, summaryHeight);
+              ctx.textAlign = 'left';
+              ctx.textBaseline = 'alphabetic';
+              ctx.fillStyle = '#94a3b8';
+              ctx.font = '15px ' + fontFamily;
+              ctx.fillText('客戶', 60, summaryY + 34);
+              ctx.fillStyle = '#1e293b';
+              ctx.font = 'bold 23px ' + fontFamily;
+              ctx.fillText(truncateText(customer.name, 310), 60, summaryY + 68);
+
+              // 顧問資料移到客戶名稱下方；不再顯示客戶電話。
+              ctx.fillStyle = '#94a3b8';
+              ctx.font = '15px ' + fontFamily;
+              ctx.fillText('顧問', 60, summaryY + 108);
+              ctx.fillStyle = '#1e293b';
+              ctx.font = 'bold 18px ' + fontFamily;
+              ctx.fillText(truncateText(advisor.name, 310), 60, summaryY + 136);
+              ctx.fillStyle = '#64748b';
+              ctx.font = '13px ' + fontFamily;
+              let advisorY = summaryY + 160;
+              if (advisor.phone) { ctx.fillText(truncateText('電話：' + advisor.phone, 315), 60, advisorY); advisorY += 21; }
+              if (advisor.email) ctx.fillText(truncateText('電郵：' + advisor.email, 315), 60, advisorY);
+
+              ctx.strokeStyle = '#e2e8f0';
+              ctx.beginPath();
+              ctx.moveTo(400, summaryY + 22);
+              ctx.lineTo(400, summaryY + summaryHeight - 22);
+              ctx.stroke();
+
+              // 原顧問資料區域改為保單數量及種類統計，不再使用底部色塊。
+              ctx.fillStyle = '#1e293b';
+              ctx.font = 'bold 58px ' + fontFamily;
+              ctx.textAlign = 'center';
+              ctx.fillText(String(policiesToInclude.length), 480, summaryY + 137);
+              ctx.font = '13px ' + fontFamily;
+              ctx.fillText('保單數量', 480, summaryY + 169);
+              ctx.textAlign = 'left';
+              ctx.fillStyle = '#1e293b';
+              ctx.font = 'bold 13px ' + fontFamily;
+              categoryEntries.forEach((entry, index) => {
+                // 九項分成兩欄（左欄五項、右欄四項），避免第九項重疊。
+                const column = index < 5 ? 0 : 1;
+                const row = index % 5;
+                const x = 535 + column * 92;
+                const categoryText = truncateText(entry[0], 82);
+                ctx.fillText(entry[1] + '  ' + categoryText, x, summaryY + 56 + row * 27);
+              });
+              // 與摘要卡保留更明顯的垂直間距，避免標題貼近客戶／顧問資料。
+              y = 452;
+            } else {
+              y = 168;
+            }
+
+            ctx.fillStyle = '#1e293b';
+            ctx.textAlign = 'left';
+            ctx.font = 'bold 22px ' + fontFamily;
+            ctx.fillText('保單資料', 40, y);
+            y += 32;
+
+            pageRows.forEach(row => {
+              const columnWidth = 350;
+              row.blocks.forEach((block, column) => {
+                const cardX = 40 + column * 370;
+                const cardY = y;
+                // 單數保單仍維持與另一欄相同的固定寬度，不延長成整行卡片。
+                const cardWidth = columnWidth;
+                const h = row.height;
+                ctx.fillStyle = '#fff';
+                ctx.fillRect(cardX, cardY, cardWidth, h);
+                ctx.strokeStyle = '#cbd5e1';
+                ctx.lineWidth = 1;
+                ctx.strokeRect(cardX, cardY, cardWidth, h);
+                ctx.fillStyle = '#3b82f6';
+                ctx.fillRect(cardX, cardY, cardWidth, 30);
+                ctx.fillStyle = '#fff';
+                ctx.font = 'bold 15px ' + fontFamily;
+                ctx.fillText('保單 ' + (block.index + 1), cardX + 12, cardY + 20);
+                // 只允許字段在內容區域內繪製，長文字即使被截斷也不會覆蓋卡片邊界。
+                ctx.save();
+                ctx.beginPath();
+                ctx.rect(cardX + 1, cardY + 31, cardWidth - 2, h - 32);
+                ctx.clip();
+              ctx.fillStyle = '#1e293b';
+              ctx.font = (pageIndex === 0 ? '12px ' : '12.5px ') + fontFamily;
+              const fieldLineHeight = pageIndex === 0 ? 18 : 19;
+              block.fields.forEach((field, fieldIndex) => {
+                  ctx.fillText(truncateText(field, cardWidth - 28), cardX + 12, cardY + 50 + fieldIndex * fieldLineHeight);
+                });
+                ctx.restore();
+              });
+              y += row.height + 14;
+            });
+
+            ctx.fillStyle = '#94a3b8';
+            ctx.textAlign = 'center';
+            ctx.font = '13px ' + fontFamily;
+            ctx.fillText('© 2024 ASTRA 專業保單管理', width / 2, pageHeight - 28);
+            return canvas.toDataURL('image/png', 1.0);
+          });
+
+          const timestamp = hkTime.getFullYear() + '' + String(hkTime.getMonth() + 1).padStart(2, '0') + String(hkTime.getDate()).padStart(2, '0') + '_' + String(hkTime.getHours()).padStart(2, '0') + String(hkTime.getMinutes()).padStart(2, '0');
+          showReportViewer(images, '客戶保單報告_' + customer.name + '_' + timestamp);
+          showLoading(false);
+          showToast(pages.length > 1 ? '報告已生成，共 ' + pages.length + ' 頁' : '報告已生成');
+          isSelectMode = false;
+          selectedPolicies = [];
+        } catch (error) {
+          showLoading(false);
+          showToast('生成失敗：' + error.message);
+          console.error('報告生成錯誤:', error);
+        }
+      }, 300);
+    }
+
+    function dataUrlToBytes(dataUrl) {
+      const base64 = String(dataUrl).split(',')[1] || '';
+      const binary = atob(base64);
+      const bytes = new Uint8Array(binary.length);
+      for (let index = 0; index < binary.length; index++) bytes[index] = binary.charCodeAt(index);
+      return bytes;
+    }
+
+    function bytesToBase64(bytes) {
+      let binary = '';
+      const chunkSize = 0x8000;
+      for (let index = 0; index < bytes.length; index += chunkSize) {
+        binary += String.fromCharCode(...bytes.subarray(index, index + chunkSize));
+      }
+      return btoa(binary);
+    }
+
+    function textToBytes(text) {
+      return new TextEncoder().encode(text);
+    }
+
+    function concatByteArrays(...arrays) {
+      const totalLength = arrays.reduce((total, array) => total + array.length, 0);
+      const output = new Uint8Array(totalLength);
+      let offset = 0;
+      arrays.forEach(array => {
+        output.set(array, offset);
+        offset += array.length;
+      });
+      return output;
+    }
+
+    function isIOSBrowserOrIPad() {
+      const userAgent = navigator.userAgent || '';
+      const isIOSDevice = /iPhone|iPad|iPod/i.test(userAgent) ||
+        (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+      return isIOSDevice;
+    }
+
+    function getSafeReportFilename(filename) {
+      return String(filename || '客戶保單報告')
+        .replace(/[\\/:*?"<>|\u0000-\u001F]/g, '_')
+        .replace(/\s+/g, ' ')
+        .trim()
+        .replace(/\.+$/g, '') || '客戶保單報告';
+    }
+
+    function shouldUseDataUrlDownload() {
+      const userAgent = navigator.userAgent || '';
+      const anchorDownloadSupported = 'download' in document.createElement('a');
+      return !anchorDownloadSupported ||
+        /EdgA|EdgiOS|SamsungBrowser|;\s*wv\)|WebView|FBAN|FBAV|Instagram|Line\//i.test(userAgent);
+    }
+
+    function imageDataUrlToJpeg(dataUrl) {
+      return new Promise((resolve, reject) => {
+        const image = new Image();
+        image.onload = () => {
+          try {
+            const canvas = document.createElement('canvas');
+            canvas.width = image.naturalWidth || image.width;
+            canvas.height = image.naturalHeight || image.height;
+            const context = canvas.getContext('2d', { alpha: false });
+            if (!context) throw new Error('無法建立 PDF 圖像轉換環境');
+            context.fillStyle = '#ffffff';
+            context.fillRect(0, 0, canvas.width, canvas.height);
+            context.drawImage(image, 0, 0);
+            resolve({
+              width: canvas.width,
+              height: canvas.height,
+              bytes: dataUrlToBytes(canvas.toDataURL('image/jpeg', 0.94))
+            });
+          } catch (error) {
+            reject(error);
+          }
+        };
+        image.onerror = () => reject(new Error('報告圖片載入失敗'));
+        image.src = dataUrl;
+      });
+    }
+
+    async function buildPdfFromImages(images) {
+      const jpegImages = [];
+      for (const image of images) jpegImages.push(await imageDataUrlToJpeg(image));
+
+      const pageWidth = 595;
+      const pageHeight = 833;
+      const objectCount = 2 + jpegImages.length * 3;
+      const objects = new Array(objectCount + 1);
+      const pageObjectNumbers = [];
+      objects[1] = textToBytes('<< /Type /Catalog /Pages 2 0 R >>');
+
+      jpegImages.forEach((image, index) => {
+        const pageObject = 3 + index * 3;
+        const contentObject = pageObject + 1;
+        const imageObject = pageObject + 2;
+        pageObjectNumbers.push(pageObject);
+        const content = 'q\n' + pageWidth + ' 0 0 ' + pageHeight + ' 0 0 cm\n/Im' + index + ' Do\nQ\n';
+        objects[pageObject] = textToBytes(
+          '<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ' + pageWidth + ' ' + pageHeight + ']' +
+          ' /Resources << /XObject << /Im' + index + ' ' + imageObject + ' 0 R >> >>' +
+          ' /Contents ' + contentObject + ' 0 R >>'
+        );
+        const contentBytes = textToBytes(content);
+        objects[contentObject] = concatByteArrays(
+          textToBytes('<< /Length ' + contentBytes.length + ' >>\nstream\n'),
+          contentBytes,
+          textToBytes('endstream')
+        );
+        objects[imageObject] = concatByteArrays(
+          textToBytes(
+            '<< /Type /XObject /Subtype /Image /Width ' + image.width +
+            ' /Height ' + image.height + ' /ColorSpace /DeviceRGB /BitsPerComponent 8' +
+            ' /Filter /DCTDecode /Length ' + image.bytes.length + ' >>\nstream\n'
+          ),
+          image.bytes,
+          textToBytes('\nendstream')
+        );
+      });
+
+      objects[2] = textToBytes(
+        '<< /Type /Pages /Kids [' + pageObjectNumbers.map(number => number + ' 0 R').join(' ') +
+        '] /Count ' + jpegImages.length + ' >>'
+      );
+
+      const header = new Uint8Array([37, 80, 68, 70, 45, 49, 46, 51, 10, 37, 255, 255, 255, 255, 10]);
+      const parts = [header];
+      const offsets = new Array(objectCount + 1).fill(0);
+      let byteOffset = header.length;
+      for (let number = 1; number <= objectCount; number++) {
+        const objectBytes = concatByteArrays(
+          textToBytes(number + ' 0 obj\n'),
+          objects[number],
+          textToBytes('\nendobj\n')
+        );
+        offsets[number] = byteOffset;
+        parts.push(objectBytes);
+        byteOffset += objectBytes.length;
+      }
+      const xrefOffset = byteOffset;
+      let xref = 'xref\n0 ' + (objectCount + 1) + '\n0000000000 65535 f \n';
+      for (let number = 1; number <= objectCount; number++) {
+        xref += String(offsets[number]).padStart(10, '0') + ' 00000 n \n';
+      }
+      xref += 'trailer\n<< /Size ' + (objectCount + 1) + ' /Root 1 0 R >>\nstartxref\n' + xrefOffset + '\n%%EOF';
+      parts.push(textToBytes(xref));
+      return concatByteArrays(...parts);
+    }
+
+    async function downloadReportPdf(images = activeReportImages, filename = activeReportFilename) {
+      if (!images || images.length === 0) {
+        showToast('目前沒有可下載的報告');
+        return;
+      }
+      const safeFilename = getSafeReportFilename(filename).replace(/\.(png|jpg|jpeg|pdf)$/i, '') + '.pdf';
+      const isIOS = isIOSBrowserOrIPad();
+      const useDataUrl = shouldUseDataUrlDownload();
+      // iOS 各瀏覽器可能不接受 download 屬性，先在使用者手勢內開啟預覽分頁。
+      const previewWindow = isIOS ? window.open('', '_blank') : null;
+      showLoading(true);
+      try {
+        const pdfBytes = await buildPdfFromImages(images);
+        const blob = new Blob([pdfBytes], { type: 'application/pdf' });
+        if (isIOS && previewWindow && !previewWindow.closed) {
+          const url = URL.createObjectURL(blob);
+          previewWindow.document.title = safeFilename;
+          previewWindow.location.href = url;
+          // iOS PDF 預覽需要較長時間載入 Blob URL，不能像一般下載一樣立即釋放。
+          setTimeout(() => URL.revokeObjectURL(url), 60000);
+          showToast('PDF 已開啟，請在 Safari 按分享 → 儲存到檔案');
+        } else {
+          let downloaded = false;
+          if (useDataUrl) {
+            // Edge/Samsung/WebView 等受限環境不接受 blob: URL，改用 data: PDF 下載。
+            const dataUrl = 'data:application/pdf;base64,' + bytesToBase64(pdfBytes);
+            const link = document.createElement('a');
+            link.href = dataUrl;
+            link.download = safeFilename;
+            link.rel = 'noopener';
+            document.body.appendChild(link);
+            link.click();
+            link.remove();
+            downloaded = true;
+          } else {
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = safeFilename;
+            link.rel = 'noopener';
+            document.body.appendChild(link);
+            link.click();
+            link.remove();
+            setTimeout(() => URL.revokeObjectURL(url), 10000);
+            downloaded = true;
+          }
+
+          // 若瀏覽器仍封鎖 data/blob 下載，使用原生檔案分享傳遞 PDF；
+          // 不會開啟其他輸出頁面，也不會改變報告內容。
+          if (useDataUrl && !downloaded && navigator.share && navigator.canShare) {
+            const file = new File([pdfBytes], safeFilename, { type: 'application/pdf' });
+            if (navigator.canShare({ files: [file] })) {
+              await navigator.share({ files: [file], title: safeFilename });
+            }
+          }
+          if (isIOS && !previewWindow) {
+            showToast('PDF 已生成，請允許瀏覽器開啟新分頁後再試');
+          } else {
+            showToast('高清 PDF 已準備下載');
+          }
+        }
+      } catch (error) {
+        if (previewWindow && !previewWindow.closed) previewWindow.close();
+        console.error('PDF 生成失敗:', error);
+        showToast('PDF 生成失敗：' + error.message);
+      } finally {
+        showLoading(false);
+      }
+    }
+
+    function showReportViewer(images, filename) {
+      const imageList = Array.isArray(images) ? images : [images];
+      activeReportImages = imageList.slice();
+      activeReportFilename = filename;
+      const safeViewerFilename = escapeHtml(getSafeReportFilename(filename));
+      const pagesHtml = imageList.map((image, index) =>
+        '<div style="margin-bottom: 18px; text-align: center;">' +
+        (imageList.length > 1 ? '<div style="color: #cbd5e1; font-size: 12px; margin-bottom: 8px;">第 ' + (index + 1) + ' / ' + imageList.length + ' 頁</div>' : '') +
+        '<img src="' + image + '" alt="客戶保單報告第 ' + (index + 1) + ' 頁" class="report-page-image" />' +
+        '</div>'
+      ).join('');
+      const viewerHtml =
+        '<div id="report-viewer" style="position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: #000; z-index: 10000; display: flex; flex-direction: column;">' +
+        '<div style="background: #1e293b; color: white; padding: 16px; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 2px 8px rgba(0,0,0,0.3);">' +
+        '<div style="flex: 1; min-width: 0;"><div style="font-size: 16px; font-weight: 700; margin-bottom: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">📊 ' + safeViewerFilename + '</div>' +
+        '<div style="font-size: 12px; color: #94a3b8;">' + (imageList.length > 1 ? '報告已自動分頁，向下滑動查看全部頁面' : '檢視完整報告') + '</div></div>' +
+        '<button type="button" onclick="downloadReportPdf()" style="background:#0f766e; border:none; color:white; border-radius:8px; padding:9px 12px; cursor:pointer; font-size:13px; margin-left:8px; white-space:nowrap;">下載 PDF</button>' +
+        '<button type="button" onclick="closeReportViewer()" style="background: rgba(255,255,255,0.1); border: none; color: white; width: 40px; height: 40px; border-radius: 50%; cursor: pointer; font-size: 24px; display: flex; align-items: center; justify-content: center; margin-left: 12px; flex-shrink: 0;">×</button></div>' +
+        '<div style="flex: 1; overflow: auto; padding: 20px;">' + pagesHtml + '</div>' +
+        '<div style="background: #1e293b; color: #94a3b8; padding: 12px 16px; text-align: center; font-size: 13px; border-top: 1px solid #334155;">可以下載高清 PDF，或長按圖片保存</div></div>';
+      const viewerElement = document.createElement('div');
+      viewerElement.innerHTML = viewerHtml;
+      document.body.appendChild(viewerElement);
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeReportViewer() {
+      const viewer = document.getElementById('report-viewer');
+      if (viewer) {
+        viewer.remove();
+      }
+      document.body.style.overflow = 'auto';
+      renderModalPolicies();
+    }
+
+    async function saveReminder(e) {
+      e.preventDefault();
+      
+      if (!selectedCustomerId || !currentAdvisorId) {
+        showToast('請先選擇客戶');
+        return;
+      }
+      
+      const reminderDate = document.getElementById('reminder-date').value;
+      const reminderContent = document.getElementById('reminder-content').value.trim();
+      
+      if (!reminderDate || !reminderContent) {
+        showToast('請填寫完整資料');
+        return;
+      }
+
+      showLoading(true);
+      
+      try {
+        await db.collection('reminders').add({
+          customerId: selectedCustomerId,
+          advisorId: currentAdvisorId,
+          reminderDate: reminderDate,
+          reminderContent: reminderContent,
+          createdAt: new Date().toISOString()
+        });
+        
+        document.getElementById('reminder-form').reset();
+        showToast('提醒已新增');
+        showLoading(false);
+      } catch (error) {
+        console.error('新增提醒失敗:', error);
+        showToast('新增提醒失敗，請稍後再試');
+        showLoading(false);
+      }
+    }
+
+    async function deleteReminder(reminderId) {
+      showConfirmDialog(
+        '確定要刪除此提醒嗎？',
+        async () => {
+          showLoading(true);
+          
+          try {
+            await db.collection('reminders').doc(reminderId).delete();
+            remindersCache = remindersCache.filter(r => r.id !== reminderId);
+            if (selectedCustomerId && !document.getElementById('customer-modal').classList.contains('hidden')) {
+              renderModalReminders();
+            }
+            if (currentAdvisorId && !document.getElementById('main-screen').classList.contains('hidden')) {
+              renderRemindersList();
+            }
+            showToast('提醒已刪除');
+            showLoading(false);
+          } catch (error) {
+            console.error('刪除提醒失敗:', error);
+            showToast('刪除提醒失敗，請稍後再試');
+            showLoading(false);
+          }
+        }
+      );
+    }
+
+    async function saveNote(e) {
+      e.preventDefault();
+      
+      if (!selectedCustomerId || !currentAdvisorId) {
+        showToast('請先選擇客戶');
+        return;
+      }
+      
+      const noteDate = document.getElementById('note-date').value;
+      const noteContent = document.getElementById('note-content').value.trim();
+      
+      if (!noteDate || !noteContent) {
+        showToast('請填寫完整資料');
+        return;
+      }
+
+      showLoading(true);
+      
+      try {
+        await db.collection('notes').add({
+          customerId: selectedCustomerId,
+          advisorId: currentAdvisorId,
+          noteDate: noteDate,
+          noteContent: noteContent,
+          createdAt: new Date().toISOString()
+        });
+        
+        document.getElementById('note-form').reset();
+        showToast('筆記已新增');
+        showLoading(false);
+      } catch (error) {
+        console.error('新增筆記失敗:', error);
+        showToast('新增筆記失敗，請稍後再試');
+        showLoading(false);
+      }
+    }
+
+    async function deleteNote(noteId) {
+      showConfirmDialog(
+        '確定要刪除此筆記嗎？',
+        async () => {
+          showLoading(true);
+          
+          try {
+            await db.collection('notes').doc(noteId).delete();
+            notesCache = notesCache.filter(n => n.id !== noteId);
+            if (selectedCustomerId && !document.getElementById('customer-modal').classList.contains('hidden')) {
+              renderModalNotes();
+            }
+            showToast('筆記已刪除');
+            showLoading(false);
+          } catch (error) {
+            console.error('刪除筆記失敗:', error);
+            showToast('刪除筆記失敗，請稍後再試');
+            showLoading(false);
+          }
+        }
+      );
+    }
+
+    function openCustomerModal(customerId) {
+      selectedCustomerId = customerId;
+      isSelectMode = false;
+      selectedPolicies = [];
+      
+      const customer = customersCache.find(c => c.id === customerId);
+      if (!customer) return;
+      
+      updateCustomerModalInfo(customer);
+      
+      renderModalPolicies();
+      renderModalReminders();
+      renderModalNotes();
+      
+      const customerModal = document.getElementById('customer-modal');
+      customerModal.classList.remove('hidden');
+      // 從提醒事項、最近生日或客戶清單進入時，固定回到客戶明細頂部，
+      // 讓右上方 WhatsApp Icon 立即可見；customer-modal 本身是主要滾動容器。
+      customerModal.scrollTop = 0;
+      const customerModalContent = customerModal.querySelector('.modal-content');
+      const resetCustomerModalScroll = () => {
+        customerModal.scrollTop = 0;
+        if (customerModalContent) customerModalContent.scrollTop = 0;
+        window.scrollTo(0, 0);
+      };
+      resetCustomerModalScroll();
+      if (typeof requestAnimationFrame === 'function') requestAnimationFrame(resetCustomerModalScroll);
+      else setTimeout(resetCustomerModalScroll, 0);
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeCustomerModal() {
+      selectedCustomerId = null;
+      isSelectMode = false;
+      selectedPolicies = [];
+      resetPolicyForm();
+      const cancelBtn = document.getElementById('cancel-edit-policy-btn');
+      if (cancelBtn) {
+        cancelBtn.remove();
+      }
+      document.getElementById('customer-modal').classList.add('hidden');
+      document.getElementById('reminder-form').reset();
+      document.getElementById('note-form').reset();
+      document.body.style.overflow = 'auto';
+      renderAllLists();
+    }
+
+    function renderAllLists() {
+      renderRemindersList();
+      renderBirthdaysList();
+      renderCustomersList();
+    }
+
+    function renderModalPolicies() {
+      if (!selectedCustomerId) return;
+      
+      const policies = policiesCache.filter(p => p.customerId === selectedCustomerId && p.advisorId === currentAdvisorId);
+      const listEl = document.getElementById('policies-list');
+      const buttonsEl = document.getElementById('policy-buttons-container');
+      
+      if (policies.length === 0) {
+        listEl.innerHTML = '<div class="empty-state">尚未新增保單</div>';
+        buttonsEl.innerHTML = '';
+        return;
+      }
+      
+      if (isSelectMode) {
+        buttonsEl.innerHTML = 
+          '<button type="button" onclick="selectAllPolicies()" class="btn-secondary">全選</button>' +
+          '<button type="button" onclick="clearSelectedPolicies()" class="btn-secondary">清除</button>' +
+          '<button type="button" onclick="toggleSelectMode()" class="btn-secondary">取消</button>' +
+          '<button type="button" onclick="downloadReport()" class="btn-primary">下載報告</button>';
+        buttonsEl.style.gridTemplateColumns = '1fr 1fr 1fr 1fr';
+      } else {
+        buttonsEl.innerHTML = 
+          '<button type="button" onclick="toggleSelectMode()" class="btn-purple">選擇保單</button>' +
+          '<button type="button" onclick="downloadReport()" class="btn-primary">下載報告</button>';
+        buttonsEl.style.gridTemplateColumns = '1fr 1fr';
+      }
+      
+      listEl.innerHTML = '';
+      policies.forEach(p => {
+        const numberLabel = p.policyType === '強積金' ? '帳戶號碼' : '保單號碼';
+        const coverageNum = p.coverageAmount ? parseFloat(p.coverageAmount) : 0;
+        const premiumNum = p.premium ? parseFloat(p.premium) : 0;
+        const isSelected = selectedPolicies.includes(p.id);
+        
+        const div = document.createElement('div');
+        div.className = 'policy-item' + (isSelected ? ' selected' : '');
+        if (isSelectMode) {
+          div.style.cursor = 'pointer';
+          div.onclick = () => togglePolicySelection(p.id);
+        }
+        
+        const headerDiv = document.createElement('div');
+        headerDiv.className = 'policy-header';
+        
+        const titleSpan = document.createElement('span');
+        titleSpan.textContent = (isSelected ? '✓ ' : '') + (p.policyNumber || ('未填寫' + numberLabel));
+        headerDiv.appendChild(titleSpan);
+        
+        if (!isSelectMode) {
+          const buttonContainer = document.createElement('div');
+          buttonContainer.style.display = 'flex';
+          buttonContainer.style.gap = '6px';
+          
+          const editBtn = document.createElement('button');
+          editBtn.className = 'btn-secondary btn-small';
+          editBtn.textContent = '編輯';
+          editBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            editPolicy(p.id);
+          });
+          
+          const deleteBtn = document.createElement('button');
+          deleteBtn.className = 'btn-danger btn-small';
+          deleteBtn.textContent = '刪除';
+          deleteBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            deletePolicy(p.id);
+          });
+          
+          buttonContainer.appendChild(editBtn);
+          buttonContainer.appendChild(deleteBtn);
+          headerDiv.appendChild(buttonContainer);
+        }
+        
+        const infoDiv = document.createElement('div');
+        infoDiv.className = 'policy-info';
+        infoDiv.innerHTML = 
+          (p.insuranceCompany ? '<div>保險公司: ' + escapeHtml(p.insuranceCompany) + '</div>' : '') +
+          (p.policyType ? '<div>保單類型: ' + escapeHtml(p.policyType) + '</div>' : '') +
+          (p.planName ? '<div>計劃名稱: ' + escapeHtml(p.planName) + '</div>' : '') +
+          (p.startDate ? '<div>保單日期: ' + escapeHtml(p.startDate) + '</div>' : '') +
+          (coverageNum > 0 ? '<div>保障金額: ' + escapeHtml(p.currency || '') + ' $' + coverageNum.toLocaleString() + '</div>' : '') +
+          (premiumNum > 0 ? '<div>每期保費: ' + escapeHtml(p.currency || '') + ' $' + premiumNum.toLocaleString() + '</div>' : '') +
+          (p.paymentTerm ? '<div>供款年期: ' + escapeHtml(p.paymentTerm) + '</div>' : '') +
+          (p.paymentFrequency ? '<div>繳費方式: ' + escapeHtml(p.paymentFrequency) + '</div>' : '');
+        
+        div.appendChild(headerDiv);
+        div.appendChild(infoDiv);
+        listEl.appendChild(div);
+      });
+    }
+
+    function renderRemindersList() {
+      if (!currentAdvisorId) return;
+      
+      const allReminders = remindersCache
+        .filter(r => r.advisorId === currentAdvisorId)
+        .map(r => {
+          const daysUntil = getDaysUntil(r.reminderDate);
+          const customer = customersCache.find(c => c.id === r.customerId);
+          return { ...r, daysUntil, customerName: customer ? customer.name : '未知客戶', customerExists: Boolean(customer) };
+        })
+        .filter(r => r.daysUntil >= 0 && r.daysUntil <= 28)
+        .sort((a, b) => a.daysUntil - b.daysUntil);
+      
+      const listEl = document.getElementById('reminders-list');
+      
+      if (allReminders.length === 0) {
+        listEl.innerHTML = '<div class="empty-state">未來28日內沒有提醒事項</div>';
+        return;
+      }
+      
+      listEl.innerHTML = '';
+      allReminders.forEach(r => {
+        let badgeClass = 'badge-gray';
+        let badgeText = '還有' + r.daysUntil + '天';
+        
+        if (r.daysUntil === 0) {
+          badgeClass = 'badge-red';
+          badgeText = '💡 今天！';
+        } else if (r.daysUntil === 1) {
+          badgeClass = 'badge-orange';
+          badgeText = '⭐️ 明天';
+        } else if (r.daysUntil <= 10) {
+          badgeClass = 'badge-yellow';
+          badgeText = '還有' + r.daysUntil + '天';
+        } else if (r.daysUntil <= 19) {
+          badgeClass = 'badge-blue';
+          badgeText = '還有' + r.daysUntil + '天';
+        } else {
+          badgeClass = 'badge-gray';
+          badgeText = '還有' + r.daysUntil + '天';
+        }
+        
+        const div = document.createElement('div');
+        div.className = 'reminder-item';
+        if (r.customerExists) {
+          div.tabIndex = 0;
+          div.setAttribute('role', 'button');
+          div.setAttribute('aria-label', '查看客戶 ' + r.customerName + ' 的保單明細');
+          div.addEventListener('click', () => openCustomerModal(r.customerId));
+          div.addEventListener('keydown', (event) => {
+            if (event.key === 'Enter' || event.key === ' ') {
+              event.preventDefault();
+              openCustomerModal(r.customerId);
+            }
+          });
+        } else {
+          div.style.cursor = 'default';
+        }
+        div.innerHTML = 
+          '<div style="flex: 1;">' +
+          '<div style="font-weight: 700; margin-bottom: 4px;">' + r.customerName + '</div>' +
+          '<div style="color: #6b7280; font-size: 12px;">' + r.reminderContent + '</div>' +
+          '</div>' +
+          '<span class="badge ' + badgeClass + '">' + badgeText + '</span>';
+        
+        listEl.appendChild(div);
+      });
+    }
+
+    function renderBirthdaysList() {
+      if (!currentAdvisorId) return;
+      
+      const allBirthdays = customersCache
+        .filter(c => c.advisorId === currentAdvisorId && c.birthdate)
+        .map(c => {
+          const daysUntil = getDaysUntilBirthday(c.birthdate);
+          return { ...c, daysUntil };
+        })
+        .filter(c => c.daysUntil !== null && c.daysUntil >= 0 && c.daysUntil <= 14)
+        .sort((a, b) => a.daysUntil - b.daysUntil);
+      
+      const listEl = document.getElementById('birthdays-list');
+      
+      if (allBirthdays.length === 0) {
+        listEl.innerHTML = '<div class="empty-state">未來14天內沒有客戶生日</div>';
+        return;
+      }
+      
+      listEl.innerHTML = '';
+      allBirthdays.forEach(c => {
+        let badgeClass = 'badge-gray';
+        let badgeText = '';
+        
+        if (c.daysUntil === 0) {
+          badgeClass = 'badge-red';
+          badgeText = '🍺 今天生日！';
+        } else if (c.daysUntil === 1) {
+          badgeClass = 'badge-orange';
+          badgeText = '⭐️ 明天';
+        } else if (c.daysUntil <= 3) {
+          badgeClass = 'badge-yellow';
+          badgeText = '還有' + c.daysUntil + '天';
+        } else if (c.daysUntil <= 7) {
+          badgeClass = 'badge-blue';
+          badgeText = '還有' + c.daysUntil + '天';
+        } else {
+          badgeClass = 'badge-gray';
+          badgeText = '還有' + c.daysUntil + '天';
+        }
+        
+        const age = calculateAge(c.birthdate);
+        // calculateAge 已按生日是否到達計算完整周歲，不能再額外加一。
+        const ageText = age !== null ? ' (' + age + '歲)' : '';
+        
+        const div = document.createElement('div');
+        div.className = 'birthday-item';
+        div.tabIndex = 0;
+        div.setAttribute('role', 'button');
+        div.setAttribute('aria-label', '查看客戶 ' + c.name + ' 的保單明細');
+        div.addEventListener('click', () => openCustomerModal(c.id));
+        div.addEventListener('keydown', (event) => {
+          if (event.key === 'Enter' || event.key === ' ') {
+            event.preventDefault();
+            openCustomerModal(c.id);
+          }
+        });
+        div.innerHTML = 
+          '<div style="flex: 1;">' +
+          '<div style="font-weight: 700; margin-bottom: 4px;">' + c.name + '</div>' +
+          '<div style="color: #6b7280; font-size: 12px;">' + c.birthdate + ageText + '</div>' +
+          '</div>' +
+          '<span class="badge ' + badgeClass + '">' + badgeText + '</span>';
+        
+        listEl.appendChild(div);
+      });
+    }
+
+    const filterCustomers = debounce(() => {
+      currentPage = 1;
+      renderCustomersList();
+    }, 300);
+
+    function changePage(page) {
+      // 使用者已明確要求換頁時，取消尚未執行的搜尋 debounce，
+      // 避免搜尋回呼稍後把頁碼重設回第 1 頁，看起來像按鈕失效。
+      if (filterCustomers && typeof filterCustomers.cancel === 'function') {
+        filterCustomers.cancel();
+      }
+
+      // 每次換頁前重新根據目前登入顧問及搜尋條件計算資料，避免
+      // Firebase 更新或搜尋 debounce 尚未完成時使用過期的 filteredCustomers。
+      const searchInput = document.getElementById('customer-search');
+      const searchTerm = searchInput ? searchInput.value.trim().toLowerCase() : '';
+      let customers = customersCache.filter(c => c.advisorId === currentAdvisorId);
+
+      if (searchTerm) {
+        customers = customers.filter(c => (c.name || '').toLowerCase().includes(searchTerm));
+      }
+
+      const totalPages = Math.max(1, Math.ceil(customers.length / itemsPerPage));
+      const requestedPage = Number.parseInt(page, 10);
+      if (!Number.isFinite(requestedPage)) return;
+
+      currentPage = Math.min(Math.max(requestedPage, 1), totalPages);
+      renderCustomersList();
+    }
+
+    function renderCustomersList() {
+      if (!currentAdvisorId) return;
+      
+      const searchTerm = document.getElementById('customer-search').value.trim().toLowerCase();
+      
+      let customers = customersCache.filter(c => c.advisorId === currentAdvisorId);
+      
+      if (searchTerm) {
+        customers = customers.filter(c => 
+          (c.name || '').toLowerCase().includes(searchTerm)
+        );
+      }
+      
+      customers.sort((a, b) => {
+        const timeA = new Date(a.createdAt || 0).getTime();
+        const timeB = new Date(b.createdAt || 0).getTime();
+        return timeB - timeA;
+      });
+      
+      filteredCustomers = customers;
+      
+      const listEl = document.getElementById('customers-list');
+      
+      if (customers.length === 0) {
+        listEl.innerHTML = '<div class="empty-state">' + (searchTerm ? '沒有符合的搜尋結果' : '尚未新增客戶') + '</div>';
+        document.getElementById('customers-pagination').innerHTML = '';
+        return;
+      }
+      
+      const totalPages = Math.ceil(customers.length / itemsPerPage);
+      // 搜尋、刪除或 Firebase 即時更新後，保留在最後一個有效頁面，
+      // 不要跳回第一頁，讓使用者不會感覺按鈕失效或畫面沒有反應。
+      if (currentPage < 1) currentPage = 1;
+      if (currentPage > totalPages) currentPage = totalPages;
+      
+      const startIndex = (currentPage - 1) * itemsPerPage;
+      const endIndex = startIndex + itemsPerPage;
+      const pageCustomers = customers.slice(startIndex, endIndex);
+      
+      listEl.innerHTML = '';
+      pageCustomers.forEach(c => {
+        const policies = policiesCache.filter(p => p.customerId === c.id);
+        const age = calculateAge(c.birthdate);
+        
+        const div = document.createElement('div');
+        div.className = 'customer-item';
+        div.onclick = () => openCustomerModal(c.id);
+        
+        div.innerHTML = 
+          '<div class="customer-name">' + escapeHtml(c.name) + '</div>' +
+          '<div class="customer-info">' +
+          (c.birthdate ? '<div>出生日期: ' + escapeHtml(c.birthdate) + (age !== null ? ' (' + age + '歲)' : '') + '</div>' : '') +
+          (c.phone ? '<div>聯絡電話: ' + escapeHtml(c.phone) + '</div>' : '') +
+          '</div>';
+        
+        listEl.appendChild(div);
+      });
+      
+      const paginationEl = document.getElementById('customers-pagination');
+      if (totalPages > 1) {
+        paginationEl.innerHTML = 
+          '<button type="button" class="customer-page-button" data-page="' + (currentPage - 1) + '"' + (currentPage === 1 ? ' disabled' : '') + ' aria-label="上一頁客戶">上一頁</button>' +
+          '<span style="color: #374151; font-weight: 600;">第 ' + currentPage + ' / ' + totalPages + ' 頁</span>' +
+          '<button type="button" class="customer-page-button" data-page="' + (currentPage + 1) + '"' + (currentPage === totalPages ? ' disabled' : '') + ' aria-label="下一頁客戶">下一頁</button>';
+
+        paginationEl.querySelectorAll('.customer-page-button').forEach(button => {
+          const activatePaginationButton = event => {
+            if (button.disabled) return;
+            const now = Date.now();
+            const suppressClickUntil = Number(paginationEl.dataset.suppressClickUntil || 0);
+            if (event.type === 'click' && now < suppressClickUntil) return;
+            if (event.type === 'pointerup') {
+              paginationEl.dataset.suppressClickUntil = String(now + 500);
+            }
+            event.preventDefault();
+            event.stopPropagation();
+            changePage(button.dataset.page);
+          };
+          button.addEventListener('pointerup', activatePaginationButton, { passive: false });
+          button.addEventListener('click', activatePaginationButton);
+        });
+      } else {
+        paginationEl.innerHTML = '';
+      }
+    }
+
+    function renderModalReminders() {
+      if (!selectedCustomerId) return;
+      
+      const reminders = remindersCache
+        .filter(r => r.customerId === selectedCustomerId)
+        .map(r => {
+          const daysUntil = getDaysUntil(r.reminderDate);
+          return { ...r, daysUntil };
+        })
+        .sort((a, b) => a.daysUntil - b.daysUntil);
+      
+      const listEl = document.getElementById('customer-reminders-list');
+      
+      if (reminders.length === 0) {
+        listEl.innerHTML = '<div class="empty-state">尚未新增提醒事項</div>';
+        return;
+      }
+      
+      listEl.innerHTML = '';
+      reminders.forEach(r => {
+        const div = document.createElement('div');
+        div.className = 'long-text-item';
+        div.style.cssText = 'padding: 12px; border-radius: 8px; margin-bottom: 8px; background: white; border: 2px solid #e5e7eb; position: relative;';
+        div.innerHTML = 
+          '<button type="button" onclick="deleteReminder(decodeURIComponent(\'' + encodeURIComponent(r.id) + '\'))" class="btn-danger btn-small" style="position: absolute; top: 8px; right: 8px;">刪除</button>' +
+          '<div class="long-text-content" style="padding-right: 80px;">' +
+          '<div style="font-weight: 700; margin-bottom: 4px; color: #1f2937; font-size: 13px;">' + escapeHtml(r.reminderDate) + '</div>' +
+          '<div style="color: #6b7280; font-size: 12px;">' + escapeHtml(r.reminderContent) + '</div>' +
+          '</div>';
+        
+        listEl.appendChild(div);
+      });
+    }
+
+    function renderModalNotes() {
+      if (!selectedCustomerId) return;
+      
+      const notes = notesCache
+        .filter(n => n.customerId === selectedCustomerId)
+        .sort((a, b) => {
+          const dateA = new Date(a.noteDate || 0);
+          const dateB = new Date(b.noteDate || 0);
+          return dateB - dateA;
+        });
+      
+      const listEl = document.getElementById('customer-notes-list');
+      
+      if (notes.length === 0) {
+        listEl.innerHTML = '<div class="empty-state">尚未新增會面筆記</div>';
+        return;
+      }
+      
+      listEl.innerHTML = '';
+      notes.forEach(n => {
+        const div = document.createElement('div');
+        div.className = 'long-text-item';
+        div.style.cssText = 'padding: 12px; border-radius: 8px; margin-bottom: 8px; background: white; border: 2px solid #e5e7eb; position: relative;';
+        div.innerHTML = 
+          '<button type="button" onclick="deleteNote(decodeURIComponent(\'' + encodeURIComponent(n.id) + '\'))" class="btn-danger btn-small" style="position: absolute; top: 8px; right: 8px;">刪除</button>' +
+          '<div class="long-text-content" style="padding-right: 80px;">' +
+          '<div style="font-weight: 700; margin-bottom: 4px; color: #1f2937; font-size: 13px;">' + escapeHtml(n.noteDate) + '</div>' +
+          '<div style="color: #6b7280; font-size: 12px;">' + escapeHtml(n.noteContent) + '</div>' +
+          '</div>';
+        
+        listEl.appendChild(div);
+      });
+    }
+
+    // 等待 Firebase SDK 載入完成
+    function waitForFirebase(timeoutMs = 15000) {
+      return new Promise((resolve, reject) => {
+        if (typeof firebase !== 'undefined' && firebase.auth && firebase.firestore) {
+          resolve();
+        } else {
+          const startedAt = Date.now();
+          const checkInterval = setInterval(() => {
+            if (typeof firebase !== 'undefined' && firebase.auth && firebase.firestore) {
+              clearInterval(checkInterval);
+              resolve();
+            } else if (Date.now() - startedAt >= timeoutMs) {
+              clearInterval(checkInterval);
+              reject(new Error('Firebase SDK 載入逾時，請檢查網絡連線或重新整理頁面'));
+            }
+          }, 50);
+        }
+      });
+    }
+
+    // 初始化應用
+    async function initializeApp() {
+      try {
+        // 等待 Firebase SDK 載入
+        await waitForFirebase();
+        
+        // 初始化 Firebase
+        if (initializeFirebase(FIREBASE_CONFIG)) {
+          setupListeners();
+
+          const savedSession = readLoginSession();
+          let restored = false;
+          if (savedSession) {
+            try {
+              // 重新讀取顧問文件，確保帳號仍存在且沒有繞過 Firebase 權限驗證。
+              const advisorSnapshot = await db.collection('advisors').doc(savedSession.advisorId).get();
+              if (advisorSnapshot.exists) {
+                const advisor = { id: advisorSnapshot.id, ...advisorSnapshot.data() };
+                if (!advisor.isFirstLogin) {
+                  currentAdvisorId = advisor.id;
+                  selectedCustomerId = savedSession.selectedCustomerId || null;
+                  const cachedAdvisorIndex = advisorsCache.findIndex(a => a.id === advisor.id);
+                  if (cachedAdvisorIndex >= 0) advisorsCache[cachedAdvisorIndex] = advisor;
+                  else advisorsCache.push(advisor);
+                  setupAdvisorDataListeners(advisor.id);
+                  document.getElementById('current-advisor-name').textContent = advisor.name || '';
+                  hideAllScreens();
+                  document.getElementById('main-screen').classList.remove('hidden');
+                  renderAllLists();
+                  restored = true;
+
+                  // 等待顧問的客戶 onSnapshot 回來後，恢復 WhatsApp 前正在查看的明細。
+                  if (selectedCustomerId) {
+                    const customerIdToRestore = selectedCustomerId;
+                    setTimeout(() => {
+                      if (currentAdvisorId === advisor.id &&
+                          customersCache.some(c => c.id === customerIdToRestore)) {
+                        openCustomerModal(customerIdToRestore);
+                      }
+                    }, 800);
+                  }
+                }
+              }
+              if (!restored) clearLoginSession();
+            } catch (restoreError) {
+              console.warn('保存的登入狀態恢復失敗，改顯示登入頁:', restoreError);
+              clearLoginSession();
+            }
+          }
+
+          setTimeout(() => {
+            showLoading(false);
+            if (!restored) {
+              hideAllScreens();
+              document.getElementById('login-screen').classList.remove('hidden');
+            }
+          }, 300);
+        } else {
+          showLoading(false);
+          hideAllScreens();
+          document.getElementById('login-screen').classList.remove('hidden');
+        }
+      } catch (error) {
+        console.error('應用初始化失敗:', error);
+        showLoading(false);
+        showToast('系統初始化失敗，請重新整理頁面');
+        hideAllScreens();
+        document.getElementById('login-screen').classList.remove('hidden');
+      }
+    }
+
+    // 頁面載入完成後初始化
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initializeApp);
+    } else {
+      initializeApp();
+    }
+
+    // 事件監聽器設置。支援一般載入及腳本動態載入兩種情況，
+    // 避免腳本在 DOMContentLoaded 之後才載入時完全沒有綁定事件。
+    function setupDomEventListeners() {
+      document.getElementById('login-form').addEventListener('submit', login);
+      document.getElementById('admin-mode-btn').addEventListener('click', showAdminLogin);
+      document.getElementById('cancel-admin-login-btn').addEventListener('click', cancelAdminLogin);
+      document.getElementById('admin-login-form').addEventListener('submit', adminLogin);
+      document.getElementById('logout-admin-btn').addEventListener('click', logoutAdmin);
+      document.getElementById('forgot-password-btn').addEventListener('click', showResetPassword);
+      document.getElementById('cancel-reset-password-btn').addEventListener('click', cancelResetPassword);
+      document.getElementById('reset-password-form').addEventListener('submit', resetPassword);
+      document.getElementById('change-password-form').addEventListener('submit', changePassword);
+      
+      document.getElementById('admin-advisor-form').addEventListener('submit', addAdvisorByAdmin);
+      document.getElementById('advisor-search').addEventListener('input', filterAdvisors);
+      
+      document.getElementById('advisor-form').addEventListener('submit', saveAdvisor);
+      document.getElementById('cancel-advisor-form-btn').addEventListener('click', cancelAdvisorForm);
+      
+      document.getElementById('edit-current-advisor-btn').addEventListener('click', editCurrentAdvisor);
+      document.getElementById('logout-btn').addEventListener('click', logout);
+      
+      document.getElementById('customer-form').addEventListener('submit', saveCustomer);
+      document.getElementById('customer-search').addEventListener('input', filterCustomers);
+      
+      document.getElementById('close-customer-modal-btn').addEventListener('click', closeCustomerModal);
+      document.getElementById('show-edit-customer-btn').addEventListener('click', showEditCustomer);
+      document.getElementById('delete-current-customer-btn').addEventListener('click', deleteCurrentCustomer);
+      document.getElementById('whatsapp-action-btn').addEventListener('click', function(e) {
+        e.stopPropagation();
+        if (this.disabled) return;
+        document.getElementById('whatsapp-menu').classList.toggle('hidden');
+      });
+      document.addEventListener('click', function(e) {
+        const menu = document.getElementById('whatsapp-menu');
+        if (menu && !e.target.closest('.customer-info-actions')) menu.classList.add('hidden');
+      });
+      
+      document.getElementById('close-edit-customer-btn').addEventListener('click', closeEditCustomer);
+      document.getElementById('cancel-edit-customer-btn').addEventListener('click', closeEditCustomer);
+      document.getElementById('edit-customer-form').addEventListener('submit', updateCustomer);
+      
+      document.getElementById('policy-form').addEventListener('submit', savePolicy);
+      document.getElementById('policy-type').addEventListener('change', toggleCustomType);
+      document.getElementById('insurance-company').addEventListener('change', toggleCustomInsurance);
+      document.getElementById('plan-name').addEventListener('change', toggleCustomPlan);
+      document.getElementById('currency').addEventListener('change', toggleCustomCurrency);
+      document.getElementById('payment-term').addEventListener('change', toggleCustomPaymentTerm);
+      
+      document.getElementById('reminder-form').addEventListener('submit', saveReminder);
+      document.getElementById('note-form').addEventListener('submit', saveNote);
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', setupDomEventListeners, { once: true });
+    } else {
+      setupDomEventListeners();
+    }
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9b885d7b5078043d',t:'MTc2NzUwNDg0OS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
